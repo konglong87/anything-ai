@@ -270,6 +270,7 @@ export default defineConfig({
           { text: '从这里开始', link: '/0-start-here/README.html' },
           { text: '理解AI', link: '/1-understand-ai/README.html' },
           { text: '选择工具', link: '/2-choose-tools/README.html' },
+          { text: '🆓 免费大模型', link: '/2-choose-tools/free-llm-api' },
           { text: '行业案例', link: '/roles/README.html' },
           { text: '进阶主题', link: '/4-advanced-topics/README.html' },
           { text: 'AI Skills', link: '/5-skills/README.html' },
