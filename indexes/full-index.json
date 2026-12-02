@@ -776,6 +776,28 @@
     ]
   },
   {
+    "title": "免费大模型 API 汇总：哪些能直接注册用",
+    "path": "2-choose-tools/free-llm-api.md",
+    "difficulty": "beginner",
+    "roles": [
+      "everyone",
+      "programmer"
+    ],
+    "type": "tool-reference",
+    "duration": "10min",
+    "tools": [
+      "deepseek",
+      "claude"
+    ],
+    "tags": [
+      "免费API",
+      "大模型",
+      "注册",
+      "OpenAI兼容",
+      "API Key"
+    ]
+  },
+  {
     "title": "AI Skills与工具链详解",
     "path": "2-choose-tools/skills-guide.md",
     "difficulty": "advanced",

@@ -34,6 +34,7 @@
 
 ## 10min
 
+- [免费大模型 API 汇总：哪些能直接注册用](2-choose-tools/free-llm-api.md) - 10min (beginner)
 - [Claude Code 快速开始指南](2-choose-tools/tools/claude/claude-code-quickstart.md) - 10min (beginner)
 - [Deep Research Feature Guide](4-advanced-topics/deep-research-guide.md) - 10min (intermediate)
 - [深度研究功能使用指南](4-advanced-topics/deep-research-guide.md) - 10min (intermediate)

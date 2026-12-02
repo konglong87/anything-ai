@@ -44,6 +44,8 @@ duration: 10min
 
 ### AI开发者工具
 
+- **[免费大模型 API 汇总](../2-choose-tools/free-llm-api.md)** - 注册就能免费调用的大模型 API 平台
+
 - **[AI开发者工具集合](ai-tools/awesome-ai-devtools.md)** - 精选AI辅助开发工具，提升编程效率
   - IDE与编辑器：Cursor、Windsurf、Replit Agent
   - 命令行工具：Aider、models

@@ -357,6 +357,7 @@ export default defineConfig({
                 { text: 'AI Skills与工具链详解', link: '/2-choose-tools/skills-guide' },
                 { text: 'AI 编程 Agent 2026', link: '/2-choose-tools/ai-coding-agents-2026' },
                 { text: '中国大模型格局 2026', link: '/2-choose-tools/china-llm-landscape-2026' },
+                { text: '免费大模型 API 汇总', link: '/2-choose-tools/free-llm-api' },
                 {
                   text: 'Claude',
                   collapsible: true,

@@ -208,6 +208,10 @@
 
 - [AI不是许愿池](0-start-here/ai-not-wishing-well.md) - 20min (beginner)
 
+## API Key
+
+- [免费大模型 API 汇总：哪些能直接注册用](2-choose-tools/free-llm-api.md) - 10min (beginner)
+
 ## Academic
 
 - [Research Writing Scenario Prompts](en/prompts/by-scene/research-writing-prompts.md) - 30 min (advanced)
@@ -1198,6 +1202,10 @@
 
 - [DeepSeek User Guide](2-choose-tools/tools/deepseek/README.md) - 45min (beginner)
 - [DeepSeek User Guide](en/2-choose-tools/tools/deepseek/README.md) - 45min (beginner)
+
+## OpenAI兼容
+
+- [免费大模型 API 汇总：哪些能直接注册用](2-choose-tools/free-llm-api.md) - 10min (beginner)
 
 ## OpenClaw
 
@@ -2796,6 +2804,10 @@
 
 - [Claude Code 快速开始指南](2-choose-tools/tools/claude/claude-code-quickstart.md) - 10min (beginner)
 
+## 免费API
+
+- [免费大模型 API 汇总：哪些能直接注册用](2-choose-tools/free-llm-api.md) - 10min (beginner)
+
 ## 入门
 
 - [AI是什么](0-start-here/what-is-ai.md) - 15min (beginner)
@@ -2889,6 +2901,10 @@
 
 - [交互式世界模拟：能力边界与评估清单](4-advanced-topics/interactive-world-models.md) - 15min (intermediate)
 - [全模态与 AI 视频生成：从「文生图」到「任意到任意」](4-advanced-topics/multimodal-video.md) - 30min (intermediate)
+
+## 大模型
+
+- [免费大模型 API 汇总：哪些能直接注册用](2-choose-tools/free-llm-api.md) - 10min (beginner)
 
 ## 奇门
 
@@ -3296,6 +3312,10 @@
 ## 治理
 
 - [Agent 安全与治理：让 Agent 可信、可控、可审计](3-ai-agents/agent-safety-governance.md) - 25min (intermediate)
+
+## 注册
+
+- [免费大模型 API 汇总：哪些能直接注册用](2-choose-tools/free-llm-api.md) - 10min (beginner)
 
 ## 测试
 
