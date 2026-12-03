@@ -271,17 +271,18 @@ export default defineConfig({
           { text: '理解AI', link: '/1-understand-ai/README.html' },
           { text: '选择工具', link: '/2-choose-tools/README.html' },
           { text: '🆓 免费大模型', link: '/2-choose-tools/free-llm-api' },
-          { text: '行业案例', link: '/roles/README.html' },
-          { text: '进阶主题', link: '/4-advanced-topics/README.html' },
           { text: 'AI Skills', link: '/5-skills/README.html' },
           { text: '提示词库', items: [
             { text: '提示词搜索与组合', link: buildSearchHref() },
             { text: '按场景与角色浏览', link: '/prompts/README.html' },
             { text: '使用方法', link: GUIDE_PATH }
           ] },
-          { text: '外部资源', link: '/resources/README.html' },
-          { text: '资源下载', link: '/assets/README.html' },
-          { text: '⭐ Star', link: 'https://github.com/konglong87/anything-ai' }
+          { text: '更多', items: [
+            { text: '行业案例', link: '/roles/README.html' },
+            { text: '进阶主题', link: '/4-advanced-topics/README.html' },
+            { text: '外部资源', link: '/resources/README.html' },
+            { text: '资源下载', link: '/assets/README.html' }
+          ] }
         ],
         sidebar: {
           '/': [
