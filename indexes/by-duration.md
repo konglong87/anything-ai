@@ -34,6 +34,8 @@
 
 ## 10min
 
+- [AI术语说人话](0-start-here/ai-jargon-plain.md) - 10min (beginner)
+- [对AI祛魅](0-start-here/demystify-ai.md) - 10min (beginner)
 - [免费大模型 API 汇总：哪些能直接注册用](2-choose-tools/free-llm-api.md) - 10min (beginner)
 - [Claude Code 快速开始指南](2-choose-tools/tools/claude/claude-code-quickstart.md) - 10min (beginner)
 - [Deep Research Feature Guide](4-advanced-topics/deep-research-guide.md) - 10min (intermediate)
@@ -86,6 +88,7 @@
 
 - [为什么不需要AI焦虑](0-start-here/ai-anxiety.md) - 15min (beginner)
 - [为什么不需要AI焦虑](0-start-here/ai-anxiety.md) - 15min (beginner)
+- [AI发展史](0-start-here/ai-history.md) - 15min (beginner)
 - [What is AI](0-start-here/what-is-ai.md) - 15min (beginner)
 - [AI是什么](0-start-here/what-is-ai.md) - 15min (beginner)
 - [Tool Selection Matrix](2-choose-tools/README.md) - 15min (beginner)

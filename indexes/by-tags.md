@@ -157,6 +157,10 @@
 
 - [氛围编程工作流程详解](roles/vibe-coding/workflow.md) - 25min (beginner)
 
+## AI历史
+
+- [AI发展史](0-start-here/ai-history.md) - 15min (beginner)
+
 ## AI原理
 
 - [系统提示词解密 - System Prompts Leaks](resources/external/system-prompts-leaks.md) - 30 min (intermediate)
@@ -186,6 +190,10 @@
 
 - [AI不是许愿池](0-start-here/ai-not-wishing-well.md) - 20min (beginner)
 
+## AI术语
+
+- [AI术语说人话](0-start-here/ai-jargon-plain.md) - 10min (beginner)
+
 ## AI焦虑
 
 - [为什么不需要AI焦虑](0-start-here/ai-anxiety.md) - 15min (beginner)
@@ -207,6 +215,7 @@
 ## AI认知
 
 - [AI不是许愿池](0-start-here/ai-not-wishing-well.md) - 20min (beginner)
+- [对AI祛魅](0-start-here/demystify-ai.md) - 10min (beginner)
 
 ## API Key
 
@@ -232,6 +241,8 @@
 
 ## Agent
 
+- [AI发展史](0-start-here/ai-history.md) - 15min (beginner)
+- [AI术语说人话](0-start-here/ai-jargon-plain.md) - 10min (beginner)
 - [Agent Architecture](1-understand-ai/agent-intro/agent-architecture.md) - 25 min (intermediate)
 - [Agent架构](1-understand-ai/agent-intro/agent-architecture.md) - 25 min (intermediate)
 - [Agent Case Studies](1-understand-ai/agent-intro/agent-cases.md) - 30 min (intermediate)
@@ -452,6 +463,7 @@
 
 ## ChatGPT
 
+- [AI发展史](0-start-here/ai-history.md) - 15min (beginner)
 - [ChatGPT User Guide](2-choose-tools/tools/chatgpt/README.md) - 25 min (beginner)
 - [ChatGPT使用指南](2-choose-tools/tools/chatgpt/README.md) - 25 min (beginner)
 - [ChatGPT User Guide](en/2-choose-tools/tools/chatgpt/README.md) - 25 min (beginner)
@@ -1095,6 +1107,7 @@
 
 ## MCP
 
+- [AI术语说人话](0-start-here/ai-jargon-plain.md) - 10min (beginner)
 - [AI Agents 全景指南](3-ai-agents/README.md) - 20min (beginner)
 - [MCP 协议与工具集成：让 Agent 连通万物](3-ai-agents/mcp-and-tools.md) - 25min (intermediate)
 - [Codex Harness 深度拆解：从 Agent 内核、工具编排到可扩展架构](4-advanced-topics/codex-harness-architecture.md) - 45min (advanced)
@@ -1209,6 +1222,7 @@
 
 ## OpenClaw
 
+- [AI发展史](0-start-here/ai-history.md) - 15min (beginner)
 - [OpenClaw 完整使用教程](2-choose-tools/tools/claude/openclaw-guide.md) - 45min (advanced)
 
 ## Orchestration Patterns
@@ -1516,6 +1530,10 @@
 
 - [Claude Code Founder's 15 Latest Tips (March 2026)](2-choose-tools/tools/claude/boris-15-tips-2026-03.md) - 30min (advanced)
 
+## Token
+
+- [AI术语说人话](0-start-here/ai-jargon-plain.md) - 10min (beginner)
+
 ## Tokenization
 
 - [Tokenization](1-understand-ai/llm-basics/tokenization.md) - 15 min (beginner)
@@ -1564,6 +1582,7 @@
 
 ## Transformer
 
+- [AI发展史](0-start-here/ai-history.md) - 15min (beginner)
 - [Attention Mechanism Explained](1-understand-ai/llm-basics/attention-mechanism.md) - 20 min (intermediate)
 - [注意力机制详解](1-understand-ai/llm-basics/attention-mechanism.md) - 20 min (intermediate)
 - [Introduction to Transformer Architecture](1-understand-ai/llm-basics/transformer-intro.md) - 15 min (beginner)
@@ -2810,6 +2829,8 @@
 
 ## 入门
 
+- [AI术语说人话](0-start-here/ai-jargon-plain.md) - 10min (beginner)
+- [对AI祛魅](0-start-here/demystify-ai.md) - 10min (beginner)
 - [AI是什么](0-start-here/what-is-ai.md) - 15min (beginner)
 
 ## 全流程开发
@@ -3273,6 +3294,10 @@
 
 - [行政AI应用指南](roles/admin/README.md) - 30min (beginner)
 
+## 时间线
+
+- [AI发展史](0-start-here/ai-history.md) - 15min (beginner)
+
 ## 智能体
 
 - [AI Agents 全景指南](3-ai-agents/README.md) - 20min (beginner)
@@ -3298,6 +3323,10 @@
 ## 框架
 
 - [Agent 框架选型指南：LangChain、CrewAI、AutoGPT 等](3-ai-agents/agent-frameworks.md) - 25min (intermediate)
+
+## 概率预测
+
+- [对AI祛魅](0-start-here/demystify-ai.md) - 10min (beginner)
 
 ## 氛围编程
 
@@ -3346,6 +3375,10 @@
 ## 生成式AI
 
 - [世界模型与具身智能：从「生成内容」到「理解并行动」](4-advanced-topics/world-models.md) - 30min (advanced)
+
+## 祛魅
+
+- [对AI祛魅](0-start-here/demystify-ai.md) - 10min (beginner)
 
 ## 离线使用
 
@@ -3501,6 +3534,10 @@
 ## 通义千问
 
 - [CC Switch 国内大模型切换教程](2-choose-tools/tools/claude/cc-switch-guide.md) - 20min (intermediate)
+
+## 通俗解释
+
+- [AI术语说人话](0-start-here/ai-jargon-plain.md) - 10min (beginner)
 
 ## 通用
 

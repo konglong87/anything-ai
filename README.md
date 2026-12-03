@@ -186,6 +186,8 @@
 
 **🗣️ 看不懂术语？** → [AI术语说人话](./0-start-here/ai-jargon-plain.md)：Agent=AI员工，LLM=大脑，Token=工资，MCP=通用接头……
 
+**🕰️ 想知道 AI 是怎么走到今天的？** → [AI发展史](./0-start-here/ai-history.md)：从 2017 年 Transformer 到 2026 年「养龙虾」和 Bot 团队，一条竖向时间线
+
 ---
 
 #### 🛠️ 我要选择合适的AI工具

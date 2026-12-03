@@ -293,6 +293,7 @@ export default defineConfig({
                 { text: 'AI是什么', link: '/0-start-here/what-is-ai' },
                 { text: '对AI祛魅', link: '/0-start-here/demystify-ai' },
                 { text: 'AI术语说人话', link: '/0-start-here/ai-jargon-plain' },
+                { text: 'AI发展史', link: '/0-start-here/ai-history' },
                 { text: '为什么不需要AI焦虑', link: '/0-start-here/ai-anxiety' },
                 { text: 'AI不是许愿池', link: '/0-start-here/ai-not-wishing-well' },
                 { text: '学习路径总览', link: '/0-start-here/learning-path' }

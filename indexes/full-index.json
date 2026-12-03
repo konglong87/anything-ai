@@ -52,6 +52,44 @@
     ]
   },
   {
+    "title": "AI发展史",
+    "path": "0-start-here/ai-history.md",
+    "difficulty": "beginner",
+    "roles": [
+      "everyone"
+    ],
+    "type": "concept",
+    "duration": "15min",
+    "tools": [],
+    "tags": [
+      "AI历史",
+      "时间线",
+      "Transformer",
+      "ChatGPT",
+      "Agent",
+      "OpenClaw"
+    ]
+  },
+  {
+    "title": "AI术语说人话",
+    "path": "0-start-here/ai-jargon-plain.md",
+    "difficulty": "beginner",
+    "roles": [
+      "everyone"
+    ],
+    "type": "concept",
+    "duration": "10min",
+    "tools": [],
+    "tags": [
+      "AI术语",
+      "入门",
+      "通俗解释",
+      "Agent",
+      "Token",
+      "MCP"
+    ]
+  },
+  {
     "title": "AI不是许愿池",
     "path": "0-start-here/ai-not-wishing-well.md",
     "difficulty": "beginner",
@@ -67,6 +105,23 @@
       "生产关系",
       "组织变革",
       "AI批判"
+    ]
+  },
+  {
+    "title": "对AI祛魅",
+    "path": "0-start-here/demystify-ai.md",
+    "difficulty": "beginner",
+    "roles": [
+      "everyone"
+    ],
+    "type": "concept",
+    "duration": "10min",
+    "tools": [],
+    "tags": [
+      "AI认知",
+      "概率预测",
+      "祛魅",
+      "入门"
     ]
   },
   {

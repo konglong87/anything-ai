@@ -16,6 +16,7 @@ export default {
     }
     app.component('JargonSearchEntry', defineAsyncComponent(() => import('./jargon/JargonSearchEntry.vue')))
     app.component('JargonLibrary', defineAsyncComponent(() => import('./jargon/JargonLibrary.vue')))
+    app.component('AITimeline', defineAsyncComponent(() => import('./AITimeline.vue')))
     app.component('JargonPrompt', defineAsyncComponent(() => import('./jargon/JargonPrompt.vue')))
   },
   Layout: LocaleSafeLayout
