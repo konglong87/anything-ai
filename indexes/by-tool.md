@@ -605,10 +605,6 @@
 - [Evaluation and Monitoring](5-skills/agent/design-patterns/chapters/19-evaluation-and-monitoring.md) - 30min (intermediate)
 - [评估与监控](5-skills/agent/design-patterns/chapters/19-evaluation-and-monitoring.md) - 30min (intermediate)
 
-## local-deployment
-
-- [OpenClaw 完整使用教程](2-choose-tools/tools/claude/openclaw-guide.md) - 45min (advanced)
-
 ## mcp
 
 - [Hermes Agent 完整指南](3-ai-agents/hermes-agent/README.md) - 60min (intermediate)
@@ -638,7 +634,7 @@
 
 ## openclaw
 
-- [OpenClaw 完整使用教程](2-choose-tools/tools/claude/openclaw-guide.md) - 45min (advanced)
+- [OpenClaw 完整使用教程](2-choose-tools/tools/claude/openclaw-guide.md) - 30min (advanced)
 
 ## qianwen
 

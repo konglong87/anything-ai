@@ -175,7 +175,6 @@
 
 ## AI工具
 
-- [OpenClaw 完整使用教程](2-choose-tools/tools/claude/openclaw-guide.md) - 45min (advanced)
 - [氛围编程工具推荐](roles/vibe-coding/tools.md) - 20min (beginner)
 
 ## AI工程
@@ -253,6 +252,7 @@
 - [AI 编程 Agent 2026 全景：Claude Code / Cursor / Codex / Copilot 怎么选](2-choose-tools/ai-coding-agents-2026.md) - 30min (intermediate)
 - [Claude Code Founder's 15 Latest Tips (March 2026)](2-choose-tools/tools/claude/boris-15-tips-2026-03.md) - 30min (advanced)
 - [Claude Code创始人15条最新使用技巧（2026年3月）](2-choose-tools/tools/claude/boris-15-tips-2026-03.md) - 30min (advanced)
+- [OpenClaw 完整使用教程](2-choose-tools/tools/claude/openclaw-guide.md) - 30min (advanced)
 - [AI Agents 全景指南](3-ai-agents/README.md) - 20min (beginner)
 - [Agent 框架选型指南：LangChain、CrewAI、AutoGPT 等](3-ai-agents/agent-frameworks.md) - 25min (intermediate)
 - [Agent 安全与治理：让 Agent 可信、可控、可审计](3-ai-agents/agent-safety-governance.md) - 25min (intermediate)
@@ -1223,7 +1223,7 @@
 ## OpenClaw
 
 - [AI发展史](0-start-here/ai-history.md) - 15min (beginner)
-- [OpenClaw 完整使用教程](2-choose-tools/tools/claude/openclaw-guide.md) - 45min (advanced)
+- [OpenClaw 完整使用教程](2-choose-tools/tools/claude/openclaw-guide.md) - 30min (advanced)
 
 ## Orchestration Patterns
 
@@ -2768,6 +2768,10 @@
 - [交互式世界模拟：能力边界与评估清单](4-advanced-topics/interactive-world-models.md) - 15min (intermediate)
 - [世界模型与具身智能：从「生成内容」到「理解并行动」](4-advanced-topics/world-models.md) - 30min (advanced)
 
+## 个人代理
+
+- [OpenClaw 完整使用教程](2-choose-tools/tools/claude/openclaw-guide.md) - 30min (advanced)
+
 ## 个性化教育
 
 - [教师AI应用指南](roles/teacher/README.md) - 30min (beginner)
@@ -2845,6 +2849,10 @@
 ## 具身智能
 
 - [世界模型与具身智能：从「生成内容」到「理解并行动」](4-advanced-topics/world-models.md) - 30min (advanced)
+
+## 养龙虾
+
+- [OpenClaw 完整使用教程](2-choose-tools/tools/claude/openclaw-guide.md) - 30min (advanced)
 
 ## 出题
 
@@ -3307,10 +3315,6 @@
 - [AI工具选择矩阵](2-choose-tools/tool-matrix.md) - 20min (beginner)
 - [编码标准 - 通用编码规范](5-skills/coding-standards/README.md) - 45min (beginner)
 
-## 本地部署
-
-- [OpenClaw 完整使用教程](2-choose-tools/tools/claude/openclaw-guide.md) - 45min (advanced)
-
 ## 权限控制
 
 - [Agent 安全与治理：让 Agent 可信、可控、可审计](3-ai-agents/agent-safety-governance.md) - 25min (intermediate)
@@ -3380,10 +3384,6 @@
 
 - [对AI祛魅](0-start-here/demystify-ai.md) - 10min (beginner)
 
-## 离线使用
-
-- [OpenClaw 完整使用教程](2-choose-tools/tools/claude/openclaw-guide.md) - 45min (advanced)
-
 ## 移动开发
 
 - [Claude Code创始人15条最新使用技巧（2026年3月）](2-choose-tools/tools/claude/boris-15-tips-2026-03.md) - 30min (advanced)
@@ -3449,6 +3449,7 @@
 
 ## 自托管
 
+- [OpenClaw 完整使用教程](2-choose-tools/tools/claude/openclaw-guide.md) - 30min (advanced)
 - [Hermes Agent 使用指南](2-choose-tools/tools/hermes/README.md) - 45min (intermediate)
 - [Hermes Agent 完整指南](3-ai-agents/hermes-agent/README.md) - 60min (intermediate)
 

@@ -329,7 +329,7 @@ AI输出: "根据2023年Gartner报告，AI市场增长45%"
 ```
 # AI可能编造不存在的参数
 response = openai.ChatCompletion.create(
-    model="gpt-4",
+    model="gpt-6.2-astra",
     messages=[...],
     non_existent_param=True  # 这个参数不存在
 )

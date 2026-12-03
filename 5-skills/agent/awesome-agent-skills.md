@@ -176,7 +176,7 @@ class EmailAgent:
     def analyze_intent(self, email_content):
         """分析邮件意图"""
         response = openai.ChatCompletion.create(
-            model="gpt-4",
+            model="gpt-6.2-astra",
             messages=[
                 {"role": "system", "content": "你是一个邮件意图分析专家"},
                 {"role": "user", "content": f"分析以下邮件的意图：{email_content}"}
@@ -187,7 +187,7 @@ class EmailAgent:
     def generate_reply(self, email_content, intent):
         """生成回复"""
         response = openai.ChatCompletion.create(
-            model="gpt-4",
+            model="gpt-6.2-astra",
             messages=[
                 {"role": "system", "content": "你是一个专业的邮件回复助手"},
                 {"role": "user", "content": f"邮件内容：{email_content}
@@ -560,7 +560,7 @@ tools = [
 ]
 
 # 创建Agent
-llm = ChatOpenAI(model="gpt-4")
+llm = ChatOpenAI(model="gpt-6.2-astra")
 agent = create_openai_functions_agent(llm, tools)
 agent_executor = AgentExecutor(agent=agent, tools=tools)
 

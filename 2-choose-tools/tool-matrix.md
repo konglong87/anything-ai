@@ -34,16 +34,16 @@ version: 1.0
 
 | 场景 | 首选工具 | 备选工具 | 为什么首选 | 成本 |
 |------|---------|---------|-----------|------|
-| **技术架构设计** | Claude | GPT-4 | Claude架构能力强，推理深度好 | $20/月 |
+| **技术架构设计** | Claude | GPT-6.2 Astra | Claude架构能力强，推理深度好 | $20/月 |
 | **代码实现** | Codex | Claude | Codex写代码bug少，代码质量高 | 按量付费 |
 | **文案创作** | DeepSeek | 豆包 | DeepSeek创意强，完全免费 | **免费** |
 | **日常对话** | 豆包 | ChatGPT | 豆包中文地道，完全免费 | **免费** |
 | **算命娱乐** | DeepSeek | 豆包 | 提示词：八字+财务+婚姻 | **免费** |
 | **文档整理** | 豆包 | DeepSeek | 豆包擅长文档处理，免费 | **免费** |
-| **数据分析** | Claude | GPT-4 | Claude分析能力强，逻辑严密 | $20/月 |
+| **数据分析** | Claude | GPT-6.2 Astra | Claude分析能力强，逻辑严密 | $20/月 |
 | **长文本处理** | Claude | Kimi | Claude支持200K上下文 | $20/月 |
 | **学习辅助** | DeepSeek | ChatGPT | DeepSeek免费，适合学习 | **免费** |
-| **英文内容** | GPT-4 | Claude | GPT-4英文地道，生态完善 | $20/月 |
+| **英文内容** | GPT-6.2 Astra | Claude | GPT-6.2 Astra英文地道，生态完善 | $20/月 |
 | **图片生成** | Gemini + Midjourney | DALL-E 3 | Gemini理解力强，Midjourney质量高 | 按量付费 |
 | **视频创作** | SeedDance (字节) | Runway | SeedDance中文友好，效果好 | 按量付费 |
 | **音乐创作** | Suno AI | Udio | Suno AI生成质量高 | 按量付费 |
@@ -312,7 +312,7 @@ version: 1.0
 
 ---
 
-### ChatGPT / GPT-4（通用对话、生态完善）
+### ChatGPT / GPT-6.2 Astra（通用对话、生态完善）
 
 **最适合**：
 - ✅ 通用问答
@@ -334,7 +334,7 @@ version: 1.0
 
 **价格**：
 - Plus版：$20/月
-- Pro版：$200/月（GPT-4.5）
+- Pro版：$200/月起
 - API：按量付费
 
 ---

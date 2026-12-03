@@ -30,9 +30,8 @@ tools: []
 | 模型 | 上下文窗口 | 特点 |
 |------|-----------|------|
 | GPT-3.5 | 4K-16K tokens | 适合短文本和对话 |
-| GPT-4 | 8K-32K tokens | 平衡性能与成本 |
-| GPT-4 Turbo | 128K tokens | 处理长文档能力强 |
-| Claude 3 | 200K tokens | 目前最大的上下文窗口 |
+| GPT-6.2 Astra | 约105万 tokens | 超长上下文，适合整个代码库和长文档 |
+| Claude 3 | 200K tokens | 长文档处理能力强 |
 | Claude 2 | 100K tokens | 长文档处理能力强 |
 | DeepSeek | 32K tokens | 中文处理优秀 |
 | LLaMA 2 | 4K tokens | 开源模型限制较大 |
@@ -258,7 +257,7 @@ tools: []
 
 **选择建议**：
 - 短文本和对话：GPT-3.5 (4K-16K)
-- 通用任务：GPT-4 (8K-32K)
+- 通用任务：GPT-6.2 Astra (最高约105万)
 - 长文档：Claude (100K-200K)
 - 中文任务：DeepSeek (32K)
 

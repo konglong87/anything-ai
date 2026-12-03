@@ -511,7 +511,7 @@ FAQ_PROMPT = """
 # 核心代码框架
 class CustomerServiceBot:
     def __init__(self):
-        self.llm = ChatOpenAI(model="gpt-4")
+        self.llm = ChatOpenAI(model="gpt-6.2-astra")
         self.vector_store = FAISS.load_local("knowledge_base")
         self.api_client = OrderAPIClient()
 

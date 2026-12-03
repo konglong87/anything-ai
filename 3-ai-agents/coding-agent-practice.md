@@ -275,7 +275,7 @@ Skills 是 Claude Code 的可复用技能系统：
 
 Cursor 支持在对话中切换模型：
 - **Claude Sonnet** — 复杂推理、长文生成
-- **GPT-4o** — 快速补全、通用任务
+- **GPT-6.2 Sol** — 快速补全、通用任务
 - **Cursor Small** — 轻量快速、行级补全
 
 **技巧**：复杂规划用 Claude，快速补全用 Small，不要一个模型干所有事。

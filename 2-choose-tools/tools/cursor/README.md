@@ -80,7 +80,7 @@ Cursor: [生成完整代码实现]
 ### 3. 多模型支持
 
 **支持的模型**：
-- GPT-4
+- GPT-6.2 Astra
 - Claude
 - 本地模型（Ollama等）
 - 其他兼容模型
@@ -120,7 +120,7 @@ Cursor: [生成完整代码实现]
 // settings.json
 {
   "cursor.ai.enabled": true,
-  "cursor.ai.model": "gpt-4",
+  "cursor.ai.model": "gpt-6.2-astra",
   "cursor.ai.temperature": 0.7
 }
 ```

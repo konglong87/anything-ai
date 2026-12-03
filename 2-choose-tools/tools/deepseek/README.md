@@ -588,7 +588,7 @@ prompt = """任何输出都要有思考过程,
 
 **选择建议**:
 - 性价比优先 → DeepSeek
-- 生态丰富 → GPT-4
+- 生态丰富 → GPT-6.2 Astra
 - 开源需求 → DeepSeek
 
 ---
@@ -777,7 +777,7 @@ for chunk in stream:
 
 ### 何时选择其他工具
 
-- 需要丰富生态 → GPT-4
+- 需要丰富生态 → GPT-6.2 Astra
 - 超长文档(>100万tokens) → Claude
 - 多模态(视频生成) → Gemini
 

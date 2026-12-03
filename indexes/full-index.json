@@ -1198,16 +1198,16 @@
       "developer"
     ],
     "type": "guide",
-    "duration": "45min",
+    "duration": "30min",
     "tools": [
-      "openclaw",
-      "local-deployment"
+      "openclaw"
     ],
     "tags": [
       "OpenClaw",
-      "本地部署",
-      "AI工具",
-      "离线使用"
+      "个人代理",
+      "Agent",
+      "养龙虾",
+      "自托管"
     ]
   },
   {

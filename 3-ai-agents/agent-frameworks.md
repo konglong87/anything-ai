@@ -55,7 +55,7 @@ from langchain.agents import AgentExecutor, create_react_agent
 from langchain.tools import Tool
 from langchain_openai import ChatOpenAI
 
-llm = ChatOpenAI(model="gpt-4")
+llm = ChatOpenAI(model="gpt-6.2-astra")
 tools = [Tool(name="search", func=search_func, description="搜索网页")]
 agent = create_react_agent(llm, tools, prompt_template)
 executor = AgentExecutor(agent=agent, tools=tools)
