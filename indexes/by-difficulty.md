@@ -570,6 +570,7 @@
 - [Implementation Planner](en/roles/planner/README.md) - 30min (intermediate)
 - [AI Programming Assistant Real Cases](en/roles/programmer/code-assistant.md) - 30min (intermediate)
 - [AI Code Review Real Cases](en/roles/programmer/code-review.md) - 30min (intermediate)
+- [Wish-Driven Programming: From Ambition to Verified Change](en/roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
 - [程序员实战提示词](prompts/by-role/programmer-prompts.md) - 25 min (intermediate)
 - [Analysis Scenario Prompts](prompts/by-scene/analysis-prompts.md) - 25 min (intermediate)
 - [分析场景提示词](prompts/by-scene/analysis-prompts.md) - 25 min (intermediate)
@@ -596,4 +597,5 @@
 - [AI代码审查实战案例](roles/programmer/code-review.md) - 30min (intermediate)
 - [TDD 指导员 - TDD Guide](roles/tdd-guide/README.md) - 30min (intermediate)
 - [费曼学习法AI应用（教师版）](roles/teacher/feynman-technique.md) - 20min (intermediate)
+- [许愿式编程：把一句愿望变成完整工程闭环](roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
 

@@ -6250,6 +6250,24 @@
     ]
   },
   {
+    "title": "Wish-Driven Programming: From Ambition to Verified Change",
+    "path": "en/roles/vibe-coding/wish-driven-programming.md",
+    "difficulty": "intermediate",
+    "roles": [
+      "vibe-coding",
+      "programmer"
+    ],
+    "type": "guide",
+    "duration": "15min",
+    "tags": [
+      "Wish-Driven Programming",
+      "AI Coding",
+      "Coding Agent",
+      "Performance",
+      "Refactoring"
+    ]
+  },
+  {
     "title": "Vibe Coding Workflow Detailed Guide",
     "path": "en/roles/vibe-coding/workflow.md",
     "difficulty": "beginner",
@@ -10082,6 +10100,24 @@
       "Copilot",
       "Claude Code",
       "工具对比"
+    ]
+  },
+  {
+    "title": "许愿式编程：把一句愿望变成完整工程闭环",
+    "path": "roles/vibe-coding/wish-driven-programming.md",
+    "difficulty": "intermediate",
+    "roles": [
+      "vibe-coding",
+      "programmer"
+    ],
+    "type": "guide",
+    "duration": "15min",
+    "tags": [
+      "许愿式编程",
+      "AI编程",
+      "Coding Agent",
+      "性能优化",
+      "代码重构"
     ]
   },
   {

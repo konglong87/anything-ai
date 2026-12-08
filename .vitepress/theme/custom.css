@@ -23,3 +23,23 @@
     font-size: 0.68rem;
   }
 }
+/* Prompt prose can wrap without changing the copied text. */
+@media (max-width: 767px) {
+  .vp-doc .copyable-prompt [class*='language-'] pre {
+    padding-top: 60px;
+  }
+
+  .vp-doc .copyable-prompt [class*='language-'] code {
+    width: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
+  .vp-doc .copyable-prompt [class*='language-'] > button.copy {
+    opacity: 1;
+  }
+
+  .vp-doc .copyable-prompt [class*='language-'] > span.lang {
+    display: none;
+  }
+}

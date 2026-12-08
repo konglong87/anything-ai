@@ -10,6 +10,8 @@ tools: [Claude, ChatGPT, DeepSeek]
 
 # 编程场景提示词
 
+**项目级重构**：[打开许愿式编程提示词](../../roles/vibe-coding/wish-driven-programming.md#copy-prompt)，把性能、简化、边界或架构目标转成先诊断、再验证的任务。
+
 ## 代码生成
 
 ### 生成REST API

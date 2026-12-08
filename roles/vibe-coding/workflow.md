@@ -277,6 +277,8 @@ npm run test:coverage
 
 **目标**：提升代码质量，优化性能
 
+如果目标是把某条关键路径大幅提速，或在行为不变的前提下简化整个模块，用 [许愿式编程](./wish-driven-programming.md) 先定基线和验收标准，再决定改什么。
+
 **具体操作**：
 
 **5.1 AI辅助Code Review**

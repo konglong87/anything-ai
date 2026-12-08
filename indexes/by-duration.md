@@ -101,11 +101,13 @@
 - [What is AI](en/0-start-here/what-is-ai.md) - 15min (beginner)
 - [Tool Selection Matrix](en/2-choose-tools/README.md) - 15min (beginner)
 - [Agent Types: From Coding Agents to Research Agents](en/3-ai-agents/agent-types.md) - 15min (beginner)
+- [Wish-Driven Programming: From Ambition to Verified Change](en/roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
 - [通用编码规则](resources/specialized/coding-rules/common/README.md) - 15min (beginner)
 - [内容创作者AI工具大全](roles/content-creator/ai-tools.md) - 15min (beginner)
 - [设计师AI工具大全](roles/designer/ai-tools.md) - 15min (beginner)
 - [财务人员AI工具大全](roles/finance/ai-tools.md) - 15min (beginner)
 - [程序员AI工具大全](roles/programmer/ai-tools.md) - 15min (beginner)
+- [许愿式编程：把一句愿望变成完整工程闭环](roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
 
 ## 1hour
 

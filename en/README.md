@@ -171,6 +171,8 @@ duration: 10min
 
 **Browse by scenario and role** → [Prompt Library](./prompts/)
 
+**[Wish-Driven Programming](./roles/vibe-coding/wish-driven-programming.md)**: turn ambitious refactoring goals into tasks with baselines, tests, and rollback plans.
+
 **Includes**:
 - By scenario: Content writing, code development, data analysis...
 - By role: Programmers, teachers, students, finance...

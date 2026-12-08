@@ -59,6 +59,7 @@
 ## AI Coding
 
 - [AI Coding Agents 2026: Claude Code vs Cursor vs Codex vs Copilot](en/2-choose-tools/ai-coding-agents-2026.md) - 30min (intermediate)
+- [Wish-Driven Programming: From Ambition to Verified Change](en/roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
 
 ## AI Cognition
 
@@ -206,6 +207,7 @@
 - [AI 编程 Agent 2026 全景：Claude Code / Cursor / Codex / Copilot 怎么选](2-choose-tools/ai-coding-agents-2026.md) - 30min (intermediate)
 - [Coding Agent 实战指南：从入门到高效协作](3-ai-agents/coding-agent-practice.md) - 30min (intermediate)
 - [氛围编程入门指南](roles/vibe-coding/README.md) - 20min (beginner)
+- [许愿式编程：把一句愿望变成完整工程闭环](roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
 
 ## AI视频
 
@@ -544,6 +546,8 @@
 - [AI Agents: A Complete Guide](en/3-ai-agents/README.md) - 20min (beginner)
 - [Agent Types: From Coding Agents to Research Agents](en/3-ai-agents/agent-types.md) - 15min (beginner)
 - [Coding Agent in Practice: From Beginner to Productive Collaboration](en/3-ai-agents/coding-agent-practice.md) - 30min (intermediate)
+- [Wish-Driven Programming: From Ambition to Verified Change](en/roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
+- [许愿式编程：把一句愿望变成完整工程闭环](roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
 
 ## Computer Vision
 
@@ -1238,6 +1242,10 @@
 - [Product Manager AI Application Guide](en/roles/product-manager/README.md) - 15 min (beginner)
 - [产品经理 AI 应用指南](roles/product-manager/README.md) - 15 min (beginner)
 
+## Performance
+
+- [Wish-Driven Programming: From Ambition to Verified Change](en/roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
+
 ## Permission Control
 
 - [Agent Safety & Governance: Making Agents Trustworthy, Controllable, and Auditable](en/3-ai-agents/agent-safety-governance.md) - 25min (intermediate)
@@ -1393,6 +1401,7 @@
 ## Refactoring
 
 - [Programmer Practical Prompts](en/prompts/by-role/programmer-prompts.md) - 25 min (intermediate)
+- [Wish-Driven Programming: From Ambition to Verified Change](en/roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
 - [程序员实战提示词](prompts/by-role/programmer-prompts.md) - 25 min (intermediate)
 
 ## Reflection
@@ -1606,6 +1615,10 @@
 ## Vibe Coding
 
 - [AI Coding Agents 2026: Claude Code vs Cursor vs Codex vs Copilot](en/2-choose-tools/ai-coding-agents-2026.md) - 30min (intermediate)
+
+## Wish-Driven Programming
+
+- [Wish-Driven Programming: From Ambition to Verified Change](en/roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
 
 ## Workflow
 
@@ -2802,6 +2815,10 @@
 
 - [AI编程助手实战案例](roles/programmer/code-assistant.md) - 30min (intermediate)
 
+## 代码重构
+
+- [许愿式编程：把一句愿望变成完整工程闭环](roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
+
 ## 任务
 
 - [2026-03-23 任务清单](todo/todo_2026_03_23.md) - 10min (beginner)
@@ -3068,6 +3085,7 @@
 ## 性能优化
 
 - [AI代码审查实战案例](roles/programmer/code-review.md) - 30min (intermediate)
+- [许愿式编程：把一句愿望变成完整工程闭环](roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
 
 ## 手相
 
@@ -3490,6 +3508,10 @@
 ## 记忆
 
 - [Agent 工作原理：感知→规划→行动→反思](3-ai-agents/agent-workflow.md) - 20min (intermediate)
+
+## 许愿式编程
+
+- [许愿式编程：把一句愿望变成完整工程闭环](roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
 
 ## 评估方法
 

@@ -215,6 +215,8 @@
 
 **[提示词搜索与组合](./prompts/jargon/README.md#jargon-search-panel)** — 输入「简洁大方的后台界面」「顺滑交互」，找到场景后填写、复制与组合。
 
+**[许愿式编程](./roles/vibe-coding/wish-driven-programming.md)**：把“快 100 倍”“删一半代码”变成有基线、测试和回退方案的任务。
+
 按场景和角色查找 → [提示词分类索引](./prompts/)
 
 **包含**：

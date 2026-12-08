@@ -277,6 +277,8 @@ Please analyze the cause and fix it.
 
 **Goal**: Improve code quality, optimize performance
 
+For an ambitious speedup or a module-wide simplification, use [Wish-Driven Programming](./wish-driven-programming.md) to set a baseline and acceptance criteria before editing.
+
 **Specific Actions**:
 
 **5.1 AI-Assisted Code Review**

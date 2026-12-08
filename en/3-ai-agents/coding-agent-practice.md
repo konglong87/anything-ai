@@ -301,6 +301,8 @@ Cursor supports switching models within a conversation:
 
 ## Decision Tree
 
+For performance work, technical debt, or a pre-upgrade review, use [Wish-Driven Programming](../roles/vibe-coding/wish-driven-programming.md) to diagnose the project before deciding which changes to approve.
+
 ```
 What are you doing?
 │

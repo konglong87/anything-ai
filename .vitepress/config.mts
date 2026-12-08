@@ -459,7 +459,8 @@ export default defineConfig({
                   collapsed: true,
                   items: [
                     { text: '工具推荐', link: '/roles/vibe-coding/tools' },
-                    { text: '工作流程', link: '/roles/vibe-coding/workflow' }
+                    { text: '工作流程', link: '/roles/vibe-coding/workflow' },
+                    { text: '许愿式编程', link: '/roles/vibe-coding/wish-driven-programming' }
                   ]
                 },
                 { text: '算命师', link: '/roles/fortune-teller/README.html' },
@@ -844,7 +845,8 @@ export default defineConfig({
                   collapsed: true,
                   items: [
                     { text: 'Tools', link: '/en/roles/vibe-coding/tools' },
-                    { text: 'Workflow', link: '/en/roles/vibe-coding/workflow' }
+                    { text: 'Workflow', link: '/en/roles/vibe-coding/workflow' },
+                    { text: 'Wish-Driven Programming', link: '/en/roles/vibe-coding/wish-driven-programming' }
                   ]
                 },
                 { text: 'Fortune Teller', link: '/en/roles/fortune-teller/README.html' },

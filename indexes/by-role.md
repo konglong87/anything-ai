@@ -765,6 +765,7 @@
 - [Programmer AI Application Guide](en/roles/programmer/README.md) - 45min (beginner)
 - [AI Programming Assistant Real Cases](en/roles/programmer/code-assistant.md) - 30min (intermediate)
 - [AI Code Review Real Cases](en/roles/programmer/code-review.md) - 30min (intermediate)
+- [Wish-Driven Programming: From Ambition to Verified Change](en/roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
 - [程序员实战提示词](prompts/by-role/programmer-prompts.md) - 25 min (intermediate)
 - [Coding Scenario Prompts](prompts/by-scene/coding-prompts.md) - 20 min (intermediate)
 - [编程场景提示词](prompts/by-scene/coding-prompts.md) - 20 min (intermediate)
@@ -785,6 +786,7 @@
 - [AI代码审查实战案例](roles/programmer/code-review.md) - 30min (intermediate)
 - [安全审计员 - Security Reviewer](roles/security-reviewer/README.md) - 45min (advanced)
 - [TDD 指导员 - TDD Guide](roles/tdd-guide/README.md) - 30min (intermediate)
+- [许愿式编程：把一句愿望变成完整工程闭环](roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
 
 ## researcher
 
@@ -943,11 +945,13 @@
 
 - [Vibe Coding Beginner's Guide](en/roles/vibe-coding/README.md) - 20min (beginner)
 - [Vibe Coding Tools Recommendation](en/roles/vibe-coding/tools.md) - 20min (beginner)
+- [Wish-Driven Programming: From Ambition to Verified Change](en/roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
 - [Vibe Coding Workflow Detailed Guide](en/roles/vibe-coding/workflow.md) - 25min (beginner)
 - [Vibe Coding Beginner's Guide](roles/vibe-coding/README.md) - 20min (beginner)
 - [氛围编程入门指南](roles/vibe-coding/README.md) - 20min (beginner)
 - [Vibe Coding Tools Recommendation](roles/vibe-coding/tools.md) - 20min (beginner)
 - [氛围编程工具推荐](roles/vibe-coding/tools.md) - 20min (beginner)
+- [许愿式编程：把一句愿望变成完整工程闭环](roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
 - [Vibe Coding Workflow Detailed Guide](roles/vibe-coding/workflow.md) - 25min (beginner)
 - [氛围编程工作流程详解](roles/vibe-coding/workflow.md) - 25min (beginner)
 

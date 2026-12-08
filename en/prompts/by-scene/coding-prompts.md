@@ -10,6 +10,8 @@ tools: [Claude, ChatGPT, DeepSeek]
 
 # Coding Scenario Prompts
 
+**Project-wide refactoring**: [Open the Wish-Driven Programming prompt](../../roles/vibe-coding/wish-driven-programming.md#copy-prompt) to turn performance, simplification, edge-case, or architecture goals into verifiable work.
+
 ## Code Generation
 
 ### Generate REST API
