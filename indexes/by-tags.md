@@ -388,11 +388,20 @@
 
 - [资源文件说明](assets/README.md) - 5min (beginner)
 
+## Astra
+
+- [GPT-6.3 Astra 实战案例：能看、能听、能一直干活的模型](4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
+- [GPT-6.3 Astra Showcase: A Model That Sees, Hears, and Keeps Working](en/4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
+
 ## Attention
 
 - [Attention Mechanism Explained](1-understand-ai/llm-basics/attention-mechanism.md) - 20 min (intermediate)
 - [注意力机制详解](1-understand-ai/llm-basics/attention-mechanism.md) - 20 min (intermediate)
 - [Attention Mechanism Explained](en/1-understand-ai/llm-basics/attention-mechanism.md) - 20 min (intermediate)
+
+## Audio Understanding
+
+- [GPT-6.3 Astra Showcase: A Model That Sees, Hears, and Keeps Working](en/4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 
 ## Audit
 
@@ -430,6 +439,11 @@
 - [System Prompt Guide](en/prompts/system-prompts.md) - 30 min (intermediate)
 - [System Prompt Guide](prompts/system-prompts.md) - 30 min (intermediate)
 - [系统提示词指南](prompts/system-prompts.md) - 30 min (intermediate)
+
+## Blender
+
+- [GPT-6.3 Astra 实战案例：能看、能听、能一直干活的模型](4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
+- [GPT-6.3 Astra Showcase: A Model That Sees, Hears, and Keeps Working](en/4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 
 ## Boris Cherny
 
@@ -742,6 +756,11 @@
 
 - [中国大模型格局 2026：DeepSeek / GLM / Kimi / Qwen 怎么选](2-choose-tools/china-llm-landscape-2026.md) - 30min (intermediate)
 - [China's LLM Landscape 2026: DeepSeek vs GLM vs Kimi vs Qwen](en/2-choose-tools/china-llm-landscape-2026.md) - 30min (intermediate)
+
+## GPT-6.3
+
+- [GPT-6.3 Astra 实战案例：能看、能听、能一直干活的模型](4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
+- [GPT-6.3 Astra Showcase: A Model That Sees, Hears, and Keeps Working](en/4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 
 ## Gemini
 
@@ -1115,9 +1134,11 @@
 - [AI Agents 全景指南](3-ai-agents/README.md) - 20min (beginner)
 - [MCP 协议与工具集成：让 Agent 连通万物](3-ai-agents/mcp-and-tools.md) - 25min (intermediate)
 - [Codex Harness 深度拆解：从 Agent 内核、工具编排到可扩展架构](4-advanced-topics/codex-harness-architecture.md) - 45min (advanced)
+- [GPT-6.3 Astra 实战案例：能看、能听、能一直干活的模型](4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 - [MCP 模型上下文协议：让 AI Agent 连通万物的开放标准](4-advanced-topics/mcp.md) - 30min (intermediate)
 - [AI Agents: A Complete Guide](en/3-ai-agents/README.md) - 20min (beginner)
 - [MCP & Tool Integration: Connecting Agents to the World](en/3-ai-agents/mcp-and-tools.md) - 25min (intermediate)
+- [GPT-6.3 Astra Showcase: A Model That Sees, Hears, and Keeps Working](en/4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 - [MCP (Model Context Protocol): The Open Standard Connecting AI Agents to Everything](en/4-advanced-topics/mcp.md) - 30min (intermediate)
 
 ## MCP Security
@@ -1249,6 +1270,10 @@
 ## Permission Control
 
 - [Agent Safety & Governance: Making Agents Trustworthy, Controllable, and Auditable](en/3-ai-agents/agent-safety-governance.md) - 25min (intermediate)
+
+## Persistent Mode
+
+- [GPT-6.3 Astra Showcase: A Model That Sees, Hears, and Keeps Working](en/4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 
 ## Physical AI
 
@@ -1615,6 +1640,10 @@
 ## Vibe Coding
 
 - [AI Coding Agents 2026: Claude Code vs Cursor vs Codex vs Copilot](en/2-choose-tools/ai-coding-agents-2026.md) - 30min (intermediate)
+
+## Video Understanding
+
+- [GPT-6.3 Astra Showcase: A Model That Sees, Hears, and Keeps Working](en/4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 
 ## Wish-Driven Programming
 
@@ -3107,6 +3136,10 @@
 
 - [HR AI应用指南](roles/hr/README.md) - 30min (beginner)
 
+## 持久模式
+
+- [GPT-6.3 Astra 实战案例：能看、能听、能一直干活的模型](4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
+
 ## 推理
 
 - [DeepSeek使用指南](2-choose-tools/tools/deepseek/README.md) - 45min (beginner)
@@ -3497,6 +3530,10 @@
 - [编码规则 - Coding Rules](resources/specialized/coding-rules/README.md) - 20min (intermediate)
 - [通用编码规则](resources/specialized/coding-rules/common/README.md) - 15min (beginner)
 
+## 视频理解
+
+- [GPT-6.3 Astra 实战案例：能看、能听、能一直干活的模型](4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
+
 ## 角色分工
 
 - [多 Agent 协作实战：从单兵作战到团队协同](3-ai-agents/multi-agent-collaboration.md) - 30min (advanced)
@@ -3582,6 +3619,10 @@
 ## 需求分析
 
 - [实现规划师 - Planner](roles/planner/README.md) - 30min (intermediate)
+
+## 音频理解
+
+- [GPT-6.3 Astra 实战案例：能看、能听、能一直干活的模型](4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 
 ## 风水
 

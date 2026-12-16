@@ -1785,6 +1785,31 @@
     "duration": "10min"
   },
   {
+    "title": "GPT-6.3 Astra 实战案例：能看、能听、能一直干活的模型",
+    "path": "4-advanced-topics/gpt-6.3-astra-showcase.md",
+    "difficulty": "intermediate",
+    "roles": [
+      "designer",
+      "programmer",
+      "student"
+    ],
+    "type": "case",
+    "duration": "25min",
+    "tools": [
+      "chatgpt",
+      "codex"
+    ],
+    "tags": [
+      "GPT-6.3",
+      "Astra",
+      "Blender",
+      "MCP",
+      "音频理解",
+      "视频理解",
+      "持久模式"
+    ]
+  },
+  {
     "title": "交互式世界模拟：能力边界与评估清单",
     "path": "4-advanced-topics/interactive-world-models.md",
     "difficulty": "intermediate",
@@ -5191,6 +5216,31 @@
     ],
     "type": "guide",
     "duration": "10min"
+  },
+  {
+    "title": "GPT-6.3 Astra Showcase: A Model That Sees, Hears, and Keeps Working",
+    "path": "en/4-advanced-topics/gpt-6.3-astra-showcase.md",
+    "difficulty": "intermediate",
+    "roles": [
+      "designer",
+      "programmer",
+      "student"
+    ],
+    "type": "case",
+    "duration": "25min",
+    "tools": [
+      "chatgpt",
+      "codex"
+    ],
+    "tags": [
+      "GPT-6.3",
+      "Astra",
+      "Blender",
+      "MCP",
+      "Audio Understanding",
+      "Video Understanding",
+      "Persistent Mode"
+    ]
   },
   {
     "title": "MCP (Model Context Protocol): The Open Standard Connecting AI Agents to Everything",

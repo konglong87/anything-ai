@@ -160,8 +160,10 @@
 
 ## designer
 
+- [GPT-6.3 Astra 实战案例：能看、能听、能一直干活的模型](4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 - [交互式世界模拟：能力边界与评估清单](4-advanced-topics/interactive-world-models.md) - 15min (intermediate)
 - [全模态与 AI 视频生成：从「文生图」到「任意到任意」](4-advanced-topics/multimodal-video.md) - 30min (intermediate)
+- [GPT-6.3 Astra Showcase: A Model That Sees, Hears, and Keeps Working](en/4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 - [Omnimodal AI & Video Generation: From Text-to-Image to Any-to-Any](en/4-advanced-topics/multimodal-video.md) - 30min (intermediate)
 - [UI Designer AI Application Guide](en/roles/designer/README.md) - 30min (beginner)
 - [UI Designer AI Application Guide](roles/designer/README.md) - 30min (beginner)
@@ -640,6 +642,7 @@
 - [Agent Development](4-advanced-topics/agent-development.md) - 60 min (advanced)
 - [Agent开发](4-advanced-topics/agent-development.md) - 60 min (advanced)
 - [Codex Harness 深度拆解：从 Agent 内核、工具编排到可扩展架构](4-advanced-topics/codex-harness-architecture.md) - 45min (advanced)
+- [GPT-6.3 Astra 实战案例：能看、能听、能一直干活的模型](4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 - [交互式世界模拟：能力边界与评估清单](4-advanced-topics/interactive-world-models.md) - 15min (intermediate)
 - [Loop Engineering: From Writing Prompts to Designing Autonomous Workflows](4-advanced-topics/loop-engineering.md) - 30min (advanced)
 - [Loop Engineering：从写提示词到设计自主工作流](4-advanced-topics/loop-engineering.md) - 30min (advanced)
@@ -752,6 +755,7 @@
 - [MCP & Tool Integration: Connecting Agents to the World](en/3-ai-agents/mcp-and-tools.md) - 25min (intermediate)
 - [Multi-Agent Collaboration in Practice: From Solo to Team](en/3-ai-agents/multi-agent-collaboration.md) - 30min (advanced)
 - [Agent Development](en/4-advanced-topics/agent-development.md) - 60 min (advanced)
+- [GPT-6.3 Astra Showcase: A Model That Sees, Hears, and Keeps Working](en/4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 - [MCP (Model Context Protocol): The Open Standard Connecting AI Agents to Everything](en/4-advanced-topics/mcp.md) - 30min (intermediate)
 - [Model Deployment](en/4-advanced-topics/model-deployment.md) - 60 min (advanced)
 - [Model Fine-tuning](en/4-advanced-topics/model-fine-tuning.md) - 60 min (advanced)
@@ -895,6 +899,7 @@
 - [AI Agents 全景指南](3-ai-agents/README.md) - 20min (beginner)
 - [Agent 类型全景：从 Coding Agent 到 Research Agent](3-ai-agents/agent-types.md) - 15min (beginner)
 - [Agent 工作原理：感知→规划→行动→反思](3-ai-agents/agent-workflow.md) - 20min (intermediate)
+- [GPT-6.3 Astra 实战案例：能看、能听、能一直干活的模型](4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 - [交互式世界模拟：能力边界与评估清单](4-advanced-topics/interactive-world-models.md) - 15min (intermediate)
 - [全模态与 AI 视频生成：从「文生图」到「任意到任意」](4-advanced-topics/multimodal-video.md) - 30min (intermediate)
 - [世界模型与具身智能：从「生成内容」到「理解并行动」](4-advanced-topics/world-models.md) - 30min (advanced)
@@ -914,6 +919,7 @@
 - [AI Agents: A Complete Guide](en/3-ai-agents/README.md) - 20min (beginner)
 - [Agent Types: From Coding Agents to Research Agents](en/3-ai-agents/agent-types.md) - 15min (beginner)
 - [How Agents Work: Perceive → Plan → Act → Reflect](en/3-ai-agents/agent-workflow.md) - 20min (intermediate)
+- [GPT-6.3 Astra Showcase: A Model That Sees, Hears, and Keeps Working](en/4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 - [Omnimodal AI & Video Generation: From Text-to-Image to Any-to-Any](en/4-advanced-topics/multimodal-video.md) - 30min (intermediate)
 - [World Models & Embodied AI: From Generating Content to Understanding and Acting](en/4-advanced-topics/world-models.md) - 30min (advanced)
 - [Learning Scenario Prompts](en/prompts/by-scene/learning-prompts.md) - 20 min (beginner)

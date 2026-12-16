@@ -244,6 +244,7 @@
 
 - [AI Agents 全景指南](./3-ai-agents/README.html) - 从概念到实战的完整路径
 - [Codex Harness 深度拆解](./4-advanced-topics/codex-harness-architecture.html) - 深入 Agent 内核、工具编排与可扩展架构
+- [GPT-6.3 Astra 实战案例](./4-advanced-topics/gpt-6.3-astra-showcase.html) - Blender 造清明上河图、听声辨车、笔迹盲猜、唇语
 - [Agent 安全与治理](./3-ai-agents/agent-safety-governance.html) - 审批、权限和安全边界
 - [Agent 设计模式](./5-skills/agent/design-patterns/README.html) - 21 个可复用的 Agent 设计模式
 
