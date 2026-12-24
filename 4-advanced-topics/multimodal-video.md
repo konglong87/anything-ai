@@ -67,6 +67,8 @@ version: 1.0
 
 ## 📚 延伸学习
 
+**[实战：打工猫的 18 秒动态漫画](./work-cat-ai-content-case.md)**：对比三版短片，拖动查看翻身九连帧，下载绘图提示词。
+
 - 各厂商官方：OpenAI Sora、Google Veo、快手可灵、字节 Seedance、Runway、Pika
 - 关注"视频生成 + 世界模型"结合方向（更物理合理的动态）
 

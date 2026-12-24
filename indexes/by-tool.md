@@ -133,6 +133,11 @@
 - [Doubao User Guide](2-choose-tools/tools/doubao/README.md) - 15 min (beginner)
 - [Doubao User Guide](en/2-choose-tools/tools/doubao/README.md) - 15 min (beginner)
 
+## FFmpeg
+
+- [打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画](4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
+- [The Office Cat: From AI Illustrations to an 18-Second Animated Comic](en/4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
+
 ## GPT
 
 - [AI工程范式演进](1-understand-ai/ai-engineering-paradigms/README.md) - 20 min (intermediate)
@@ -151,10 +156,20 @@
 - [GitHub Copilot使用指南](2-choose-tools/tools/copilot/README.md) - 20 min (beginner)
 - [GitHub Copilot User Guide](en/2-choose-tools/tools/copilot/README.md) - 20 min (beginner)
 
+## Jiuan Image
+
+- [打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画](4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
+- [The Office Cat: From AI Illustrations to an 18-Second Animated Comic](en/4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
+
 ## Knowledge Base
 
 - [Context Engineering - 上下文工程](1-understand-ai/ai-engineering-paradigms/context-engineering/README.md) - 20 min (intermediate)
 - [Context Engineering - 上下文工程](en/1-understand-ai/ai-engineering-paradigms/context-engineering/README.md) - 20 min (intermediate)
+
+## Kokoro
+
+- [打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画](4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
+- [The Office Cat: From AI Illustrations to an 18-Second Animated Comic](en/4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 
 ## adk
 

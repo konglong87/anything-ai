@@ -2155,6 +2155,30 @@
     ]
   },
   {
+    "title": "打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画",
+    "path": "4-advanced-topics/work-cat-ai-content-case.md",
+    "difficulty": "intermediate",
+    "roles": [
+      "content-creator",
+      "designer",
+      "programmer",
+      "student"
+    ],
+    "type": "case",
+    "duration": "30min",
+    "tools": [
+      "Jiuan Image",
+      "FFmpeg",
+      "Kokoro"
+    ],
+    "tags": [
+      "AI绘图",
+      "AI视频",
+      "多模态",
+      "内容创作"
+    ]
+  },
+  {
     "title": "世界模型与具身智能：从「生成内容」到「理解并行动」",
     "path": "4-advanced-topics/world-models.md",
     "difficulty": "advanced",
@@ -5393,6 +5417,30 @@
     "tags": [
       "Reinforcement Learning",
       "RL"
+    ]
+  },
+  {
+    "title": "The Office Cat: From AI Illustrations to an 18-Second Animated Comic",
+    "path": "en/4-advanced-topics/work-cat-ai-content-case.md",
+    "difficulty": "intermediate",
+    "roles": [
+      "content-creator",
+      "designer",
+      "programmer",
+      "student"
+    ],
+    "type": "case",
+    "duration": "30min",
+    "tools": [
+      "Jiuan Image",
+      "FFmpeg",
+      "Kokoro"
+    ],
+    "tags": [
+      "AI Illustration",
+      "AI Video",
+      "Multimodal",
+      "Content Creation"
     ]
   },
   {

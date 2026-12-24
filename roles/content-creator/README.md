@@ -47,6 +47,8 @@ duration: 45min
 
 ### 视频脚本
 
+**[实战：打工猫的 18 秒动态漫画](../../4-advanced-topics/work-cat-ai-content-case.md)**：对比三版短片，拖动查看翻身九连帧，下载绘图提示词。
+
 - 脚本结构
 - 分镜设计
 - 节奏把控

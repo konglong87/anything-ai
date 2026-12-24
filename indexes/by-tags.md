@@ -85,6 +85,10 @@
 - [AI Fortune Teller Application Guide](en/roles/fortune-teller/README.md) - 30min (beginner)
 - [AI Fortune Teller Application Guide](roles/fortune-teller/README.md) - 30min (beginner)
 
+## AI Illustration
+
+- [The Office Cat: From AI Illustrations to an 18-Second Animated Comic](en/4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
+
 ## AI Painting
 
 - [AI Painting Resources](en/resources/specialized/ai-painting-resources.md) - 10 min (beginner)
@@ -115,6 +119,7 @@
 ## AI Video
 
 - [Omnimodal AI & Video Generation: From Text-to-Image to Any-to-Any](en/4-advanced-topics/multimodal-video.md) - 30min (intermediate)
+- [The Office Cat: From AI Illustrations to an 18-Second Animated Comic](en/4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 
 ## AI anxiety
 
@@ -202,6 +207,10 @@
 
 - [AI算命师应用指南](roles/fortune-teller/README.md) - 30min (beginner)
 
+## AI绘图
+
+- [打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画](4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
+
 ## AI编程
 
 - [AI 编程 Agent 2026 全景：Claude Code / Cursor / Codex / Copilot 怎么选](2-choose-tools/ai-coding-agents-2026.md) - 30min (intermediate)
@@ -212,6 +221,7 @@
 ## AI视频
 
 - [全模态与 AI 视频生成：从「文生图」到「任意到任意」](4-advanced-topics/multimodal-video.md) - 30min (intermediate)
+- [打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画](4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 
 ## AI认知
 
@@ -574,6 +584,10 @@
 - [Writing Scenario Prompts](en/prompts/by-scene/writing-prompts.md) - 20 min (beginner)
 - [Writing Scenario Prompts](prompts/by-scene/writing-prompts.md) - 20 min (beginner)
 - [写作场景提示词](prompts/by-scene/writing-prompts.md) - 20 min (beginner)
+
+## Content Creation
+
+- [The Office Cat: From AI Illustrations to an 18-Second Animated Comic](en/4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 
 ## Context Engineering
 
@@ -1188,6 +1202,7 @@
 ## Multimodal
 
 - [Omnimodal AI & Video Generation: From Text-to-Image to Any-to-Any](en/4-advanced-topics/multimodal-video.md) - 30min (intermediate)
+- [The Office Cat: From AI Illustrations to an 18-Second Animated Comic](en/4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 
 ## NLP
 
@@ -2900,6 +2915,10 @@
 
 - [OpenClaw 完整使用教程](2-choose-tools/tools/claude/openclaw-guide.md) - 30min (advanced)
 
+## 内容创作
+
+- [打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画](4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
+
 ## 出题
 
 - [教师AI应用指南](roles/teacher/README.md) - 30min (beginner)
@@ -2976,6 +2995,7 @@
 
 - [交互式世界模拟：能力边界与评估清单](4-advanced-topics/interactive-world-models.md) - 15min (intermediate)
 - [全模态与 AI 视频生成：从「文生图」到「任意到任意」](4-advanced-topics/multimodal-video.md) - 30min (intermediate)
+- [打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画](4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 
 ## 大模型
 

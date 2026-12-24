@@ -1,0 +1,91 @@
+# AI 时代的三大野生定律 · 低清选稿
+
+Jiuan CLI (`imagegen-jiuan`) · `gpt-image-2.5-sunburst` · `low` · `--no-augment` · PNG · 竖版 1024×1536，方图 1024×1024。
+
+## 06a-sleep.png · generate
+
+一张能直接转发的方形原创打工猫表情包，复古日系四格漫画的单格，暖白纸、手画粗黑墨线、平涂色块，轮廓笨拙可爱，少量丝网印刷颗粒，不要边框。上方居中用极粗黑色手写汉字准确写一行‘我们先大睡再说’，下方居中一行稍小的手写英文‘sleep is all you need’。除此没有文字。中央大主角是一只原创的白色矮胖猫，大而扁圆的白猫脸，左耳尖黑，额头三道短橘毛，粉色三角小鼻子，两颊各两根短胡须，眼下灰黑眼袋，穿芥末黄黑格子衬衣，蓝色挂绳白色空白工牌。它抱着枕头在电脑桌面上仰面呼呼大睡，嘴角一滴口水，隆起的橘黄色被子露出一只粉色肉垫和工牌。旁边一台小巧的蓝白方脑袋机器人长着四条忙出残影的机械胳膊，疯狂敲键盘。动静反差强烈，大猫小机器人。背景干净大留白，形象极其好记，字号适合手机。
+
+## 02-tower.png · generate
+
+竖版高品位讽刺杂志插画海报，标题‘AI 时代众生相’，底部唯一一行题注‘技术在向上突破，责任在向下传递。’其余地方不出现文字数字、刊号和标志。像一张精细的老报纸彩色版画，暖象牙纸、靛蓝墨、朱红、暗金，钢笔排线和轻微印刷套色偏移，诙谐而克制，手工排版。画面是一个正面剖开的窄长互联网公司办公楼，四层不同故事在同一建筑骨架内连通，层与层有楼板，绝非四幅独立漫画。视觉主线是一根醒目的朱红色粗管道，沿楼层蜿蜒向下，每层有透明的观察口，看得到里面输送着黑色甲虫。顶层：西装老板们举香槟庆祝，机械臂高举发光金芯片，墙上红色业绩箭头冲破屋顶；二层：滚滚代码纸带的生产线上黑甲虫成灾，服务器冒火花，一个经理正用大剪刀剪断下方安全网；三层：几个人类程序员在工位和行军床上盖被子横七竖八熟睡；底层地下室：唯一一个睁眼的倒霉人类小职员被一盏台灯照亮，正低头签字，背着一口硕大的黑铁锅，上方管道开口把甲虫倾泻到他的锅里。以视觉叙事表现繁荣在上，代价在下。各层动作清晰，留足标题和题注空间，人物是人类，没有猫。
+
+## 04-doomsday.png · generate
+
+竖版科幻灾难电影概念海报，叙事写实数字厚涂，精致有电影质感，极强的冷暖对比和荒诞幽默。画面顶端整齐巨大的象牙白粗体英文标题分成两行‘SLEEP IS’和‘ALL YOU NEED’，底部仅一句清晰中文‘你们先 AGI，我先大睡。’无其它文字、无水印、无演职表。前景占画面近半：从略高的角度近距离看一张斜放在破碎马路正中央的豪华白色大床，柔软洁净蓬松被褥。一位穿条纹睡衣的年轻成年东亚男程序员仰着头抱枕睡得很香，黑色眼罩推在额头，闭眼带满足微笑，脸清楚可见。床边一盏落地灯，投下一个温暖的完整琥珀色光圈。光圈以外是冰蓝色深夜，末日赛博都市在暴风中毁灭：巨型黑色机械甲虫爬过断裂摩天楼，巨大的发光芯片悬浮天空，机房起火，蓝色电弧、碎片和代码雨猛烈飞舞。中景西装经理手举纸张绝望地跑向床，却被风吹得寸步难行。动势都围绕正中安睡的人，不让背景压住主体。视线第一秒看到温馨的床，第二秒看到背后的世界末日。
+
+## 06b-crash.png · 参考 06a-sleep.png · edit
+
+以输入图片为角色和画风参考，画下一集独立的正方形表情包。与原图完全一致的暖白纸、油画棒颗粒、粗黑手绘线条、同样的标题和底部字体及位置。保留白胖猫的外貌（画面右侧耳朵黑色、橘色额头毛、黑眼圈、格子黄衬衫、蓝绳工牌）以及小蓝白机器人外貌。彻底改变姿势和场景，去除原图文字、床和枕头。近景大猫睁着极度疲惫的半眯死鱼眼，平静地双爪端着白色咖啡杯坐在工位，身后两台服务器燃起夸张橘红色大火，三只黑甲虫飞出，右边小机器人对着失火的机房开心地竖起大拇指。背景简洁，反差搞笑。只写两行文字：上方大号黑色标题‘互联网大 BUG 时代’，底部一行黑色手写字‘代码生成得很快，事故也是。’ 不加引号和其它字。
+
+## 06b-corrected.png · 基于上一步更正标题 · edit
+
+只更正画面最顶部第一行的黑色标题。原来的前三个字错误，请把整行完全擦除重写，准确写出下面这一行，左到右九个字符，手绘粗黑色字体：
+互联网大 BUG 时代
+特别注意开头依次是“互”、“联”、“网”，三个字完整无误。字体略微缩小以确保空间足够。不要加引号。其余部分完全不动，保留猫咪、火焰、小机器人、背景和下方“代码生成得很快，事故也是。”原样。
+
+## 06c-wok.png · 参考 06a-sleep.png · edit
+
+参考输入图，画同一套方形表情包的第三集。保持原图暖白纸、油画棒颗粒、粗黑墨线平涂、标题与底部字体和位置。保留同一只矮胖白猫，画面右侧黑色耳朵、橘色额头毛、眼袋、黄黑格子衬衣、蓝绳空白工牌。去掉原图的文字、床和键盘。新场景：白猫面朝右侧弓着背，背上一口有两只锅耳的巨大笨重黑铁炒锅，用粗绳背在肩上。巨大黑锅占画面左半边，压得猫两腿发抖，睁着失去高光的死鱼眼，含泪伸出右爪握笔签字。右边同一台蓝白小机器人露出开心笑脸，双手递来一张有红印章的文件，纸上只有示意横线。简洁白底，幽默讽刺。仅有的文案：顶端一行大粗黑手写‘人类最后的护城河’，底部一行粗黑字‘承担法律责任。’ 不要引号和其它文字。
+
+## 07-fusion.png · 参考 06a-sleep.png · edit
+
+输入图仅为角色设定参考，保留这只打工猫标志性的白色胖脸，画面右边的耳朵是黑色，橘色额头毛、灰色眼袋、黄黑格子衬衫、蓝色挂绳白色工牌。全新绘制竖版电影海报，去掉原图所有文字、米白背景与表情包版式。高级动画电影美术，丝网印刷肌理叠加电影光影，孔雀蓝的夜色、熔岩朱红与蜂蜜黄对撞，丰富细腻，夸张空间透视。叙事为一栋未来互联网公司的纵向剖面，从顶层繁荣一路滑向地下室。海报上方留出暗色净空，奶白色有力量的醒目中文标题‘AI 时代的三大野生定律’。顶层远景：巨大发光金色芯片如太阳悬浮在屋顶，机械臂和西装老板们举杯欢庆；中层：黑色巨型甲虫爬出失火的服务器，电弧爆裂，大楼开裂，满天火星。画面最突出的视觉中心：和参考图一模一样的可爱大脸猫，在被炸开的楼层边缘抱被子安睡，闭眼流口水，暖黄台灯圈出一片宁静，主体要大，柔暖床铺与冷色末日反差极强。最底部地下室另有一只小号的同款猫咪，睁着黑眼圈弯腰背着一口巨大黑铁锅，在蓝白小机器人递来的事故单上签字。一根橘红色管道沿楼房外侧一路向下，将上层黑色甲虫直接倾倒进下层猫背的锅中。一幅连续场景，不要拼贴或分格。底部一行清晰浅色粗字‘没睡着的那个，在复盘会上背锅。’ 全图只有标题和这句中文，无其他文字无水印。
+
+# 大睡理论系列 · 低清预览提示词
+
+Jiuan Image CLI adapter: `imagegen-jiuan`
+Model: `gpt-image-2.5-sunburst`
+Quality: `low`
+Size: `1024x1536`
+Mode: edit with the previous打工猫 reference image
+
+## A
+
+以输入图仅作打工猫人物设定，去掉原图文字、背景、机器人和原构图。重新绘制一张竖幅中国山水画轴式艺术海报，真正的水墨写意与青绿山水、淡赭石、细金线，宣纸晕染，空灵宁静而荒诞。主角仍是原图圆胖白猫，画面右耳黑色、橘色额纹、眼袋、黄黑格子衫蓝绳工牌，闭眼流口水。右下前景，它枕着双爪在悬崖巨石上侧卧酣睡，橘黄薄被搭着肚子，旁边一盏清茶，松枝从右侧伸出。猫要大，面部清晰。远处云海缥缈，峰峦竟由层层服务器机柜堆成，机柜透出青色微光；小如飞鹤的机械人御剑飞升，远天一线金色闪电。左侧大片米白留白，最重要是四个极大浓墨行楷题字，自上而下单列清晰写“大睡理论”，一个字占一格，笔势潇洒。题字旁细小竖排两列诗句，右列“他强任他强，清风拂山岗。”左列“他卷任他卷，我先睡一晚。”下方朱红小印“已悟”。不要其他文字或英文。图像有古画格调，标题约占整幅高度的三分之二。
+
+## B
+
+角色设定参考输入猫和机器人，去掉原图文字、背景、蜡笔笔触。全新竖版史诗级灾难动画电影海报，精美立体电影渲染、低机位超广角、深蓝电光与暖金强对比。世界末日的高楼之间躺着一只像山一样大的圆胖白色打工猫，右侧黑耳、橘色额纹、眼袋、黄黑格衬衣蓝绳工牌跟参考一致，抱枕闭眼微笑流口水，被窝像一片暖黄色丘陵，巨大肉垫近景，猫占画面六成。强调比例：一只蓝白小机器人正用力给它拉被角，微小的程序员抱着笔记本电脑从床边大街奔逃。高楼间服务器爆炸、蓝色代码雨、末日红云中的巨大青蓝色机械人正双手托起一枚发光芯片，闪电从它背后划过。大猫无动于衷。构图紧凑有冲击力。上方首先映入眼帘的是横排四个巨大的象牙白电影黑体标题“大睡理论”，下方一行窄体大写英文“SLEEP IS ALL YOU NEED”。最底端一行清晰的米色小字“在一个指数级发展的时代，保持充足的睡眠。”不要任何其他文字、logo或引号。
+
+## C
+
+用输入图中同一只打工猫和小机器人画一张全新极简竖版海报。不要复用输入图姿势、文字、被子、床或构图。复古暖白纸，油画棒黑粗线，幽默而克制，平涂色块，留白占40%。四个巨大、可爱笨拙但标准的黑色手写字“大睡理论”在画面上部横排，字形饱满，清晰醒目。中央一只矮胖白猫四脚朝天瘫成一摊，肚皮朝上，粉肉垫，嘴角口水，头歪向一侧，画面右侧黑耳、橘色额头毛、黑眼圈、黄色格子衬衣敞开、蓝绳工牌歪到脸上；旁边一只小小的蓝白方脑袋机器人紧张地疯狂敲一台笔记本电脑，动静对比。没有背景道具或地平线。下方居中两行清晰手写：“AI 负责深度学习。”换行“我负责深度睡眠。”最下面一行小写英文“sleep is all you need.”。整体像一张值得收藏的独立插画明信片，不要其他字，不加边框。
+
+## D
+
+只参考输入图打工猫与小机器人形象，删除原图文字和构图。重新绘制一张竖版双层剖面讽刺电影海报，上下各占一半，分别有自己的超大标题。高品质动画电影手绘背景，立体光影。用一块震裂的混凝土楼板横贯正中，串起两个世界。上半部是地狱：深蓝机房，火光血红，蓝白机器人多臂敲代码，巨型黑甲虫从燃烧的服务器里涌出，一个西装经理用大剪刀剪开安全网，程序员抱着电脑逃跑。最上方用巨大浅黄色粗黑体横排清晰写“大bug时代”，bug三个字母小写，紧接下一行小字“代码生成得很快，事故也是。”下半部是天堂：温馨暖黄卧室，天花板震落灰尘，床头小灯，近景是原图白胖大猫，黑耳橘额纹、黄格衫工牌，戴着蓝眼罩侧躺，拉起奶油色被子翻个身继续睡。下半部楼板下方左侧大字横排“大睡理论”，旁边避开猫脸，小字“AI 负责深度学习，我负责深度睡眠。”底部居中简洁题注“世界正在发生巨变，而我正在进入深睡。”文字融入各自场景，无多余字，无引号。两行大标题同样重要，要非常大而准确。
+
+## E
+
+以输入图仅为角色参考，删掉原图文字和背景。全新竖版复古应急避险宣传画，像一本正经的老式公共安全手册封面，米黄纸张磨损，朱红、黑、藏青三色套印，手绘粗网点、斜切爆炸线和醒目警示边框，冷幽默。顶部巨大的朱红色标题“大bug时代”，bug为小写英文，其下深蓝色副标题“人类生存指南”。画面中段是事故现场，服务器连续两次爆炸，黑甲虫四溅，红色显示器亮起警报三角符号，输入图同款可爱的蓝白机器人笑着竖起拇指，气泡说“没关系，我已经修好了。”前景反差：同款白胖猫，右边黑耳朵，额上橘纹，黄黑格子衫蓝绳工牌，靠着椅背安详入睡，胸口抱着一本硕大的深蓝色线装武功秘籍，封面正对观众，浅黄色题签上用极其醒目的黑色竖排四字“大睡理论”，确保这四个字清晰、完整、很大。底部红色横幅大白字“遇事不决，先睡一觉。”角落小字“人类自我保护协会 · 出品”。除这些内容之外不出现文字，不要写编号或其它标签。
+
+## F
+
+只参考输入打工猫的外观，去除原文字、床和背景，全新一张极精美的竖版东方武侠赛博修仙游戏主视觉，手绘仙侠厚涂，金粉、深靛青、暗红，旋转的云气形成宏大纵深。雷劫降世，上方巨大黑甲虫魔神由代码、机械甲壳和密密麻麻的甲虫组成，血红双眼俯瞰古代飞檐与未来霓虹混合的城市，数位极小的程序员背着键盘御剑迎战。画面下半中央是参考图那只白胖猫，黄色格子衫，蓝色挂绳工牌，右侧黑耳、橘色额头毛，它安详地抱着尾巴蜷睡在一团金色祥云上，周身有巨大明亮圆形金光结界，魔神的闪电和来电提示、闹钟、黑甲虫在结界上纷纷弹飞，蓝白机器人在一旁恭敬地用蒲扇扇风。一册巨大的深蓝色金边线装秘籍浮在猫身旁左前景，正面朝向观众，封面竖排四个非常醒目的金色大字“大睡理论”。天空顶部巨大有力的血红行楷书法题字“大bug时代”，bug必须小写，红字在深色云雾中清晰可辨。最下面一行米金色题诗“世人皆在渡劫，唯我已然入睡。”不得出现其他文字。强调猫的可爱和神态的松弛，天地动荡唯它不动，明确看见两个主题词。
+
+# 动画分层素材 / Animation layers
+
+## bug
+
+One single, iconic science fiction beetle villain seen from EXACTLY DIRECTLY OVERHEAD on SOLID PURE WHITE (#ffffff), no drop shadow, no floor. Top-down orthographic sprite for 2D animation, symmetric, its HEAD at TOP of picture. A chunky mischievous robotic insect, like a literal software bug, with an indigo-black segmented metallic carapace and fiery red glowing slash eyes and two menacing little fangs. Glowing orange scarlet cybernetic circuitry and little bright triangular danger symbol on the shell. Metallic cel-shaded detailing, bold ink outline, illustrated high budget animated movie style, strong warm edge light on left and blue rim light on right. Full body. Six very short tucked-in jointed legs, antennae short. Leave white margins all around. No words, no letters, no extra characters, no scenery, no ground reflection.
+
+## cat
+
+Image 1 is character reference only. Create a professional traditional animation keyframe sprite sheet for the same round fat white employee cat in mustard yellow checkered shirt, blue lanyard and blank ID badge, black patch on one ear and orange forehead stripes. Premium warm hand-painted anime cel shading, bold ink line, amber light from left, indigo rim from right. NO TEXT. A precise grid of 3 columns and 3 rows, nine evenly spaced individual drawings, no grid lines. Square canvas. Each of the 9 white cells contains just the isolated sleeping cat hugging a small saffron blanket, on perfectly solid white with no scenery, no bed, no pillow, no props, no shadows on ground. Full silhouette inside each cell with white padding all around. Same scale and fixed camera looking slightly down from the foot of bed. Show nine successive DIFFERENT phases of ONE continuous sideways rolling-over motion, chronologically left to right, top to bottom. First row: sleepy cat on its BACK face up snoring, then raises paws, then starts rotating its body to screen right. Middle row: turns 45 degrees, profile facing right, curls up while rolling away from viewer. Bottom row: rolls onto other side AWAY from viewer so we see its round checkered back with its tail and back of its head, then snuggles into the blanket, last frame completely shows the BACK of the sleeping cat. Closed eyes throughout, no robot, no letters or badges with marks. The distinctive cat is the same rotund and funny one from reference. The roll must visibly change from face to back. Never repeat the same pose in all frames.
+
+## rack
+
+Vertical edge-to-edge hand-painted animation background, NO CHARACTERS, no cats, no bugs, no people, no robots, no text, no words, no typography, no numbers. A dramatic straight-on CLOSE UP of a single dark blue server cabinet in an internet company's data center at 2AM. Fill width with this one rack of computer servers, lots of layered tactile machine details: teal and amber indicator LEDs, black mesh air vents, patch cables framing the left and right edges, brushed steel, reflected deep orange alarm lights and thin haze. IMPORTANT: in the exact center of the picture at half height, one server blade is missing, creating a conspicuous large horizontal pitch black empty rectangular open slot with glowing red inner edges; this is a mysterious dark hole in the rack 65% of picture width and 10% picture height. The area immediately below the slot is clear metal server fronts with vents, free of cables, a crawling surface. Dark corners. Visual language of premium hand-painted anime film, ink outlines, indigo noir shadows with hot red warning lights, slightly distressed grain. No split screens, no writing or signs.
+
+## robot
+
+Full bleed cinematic vertical 2D animation key art for a funny late night AI office cartoon. No text anywhere. Use the small blue and white robot in the provided reference as the sole character, OMIT the cat. Beautiful lush painted animation background with hand inked cel shaded character, expressive texture, indigo dark shadows, luminous cyan accents and golden desk lamp. Centered medium frontal shot: the cute blue white round square robot with glowing cyan determined eyes on black visor, blue antenna, sitting behind its desk, frantically typing with two white round mechanical hands on a wide clearly visible cyan backlit mechanical keyboard facing camera across the lower middle. Both gloved hands and bent arms clearly separated, hovering over the key caps, fingers curled downward. Show the full keyboard. The robot head occupies the middle third, its two hands around 66 percent image height. Focus on robot, cinematic perspective. Upper third detailed dark server room behind it, rows of monitors with abstract teal code marks, cable runs overhead, amber practical lights, dark empty space above antenna. Foreground bottom quarter out of focus cables and desk edge in deep navy. No speed lines, no readable words, no border, no watermark, no titles, no logos. NOT a poster with text.
+
+## room
+
+Create a single vertical 2:3 edge to edge cinematic hand painted animation background plate, no text. A cozy EMPTY bed fills lower 70 percent. Camera looking down at the bed slightly angled from the foot, symmetrical. A large plump cream pillow centered horizontally, halfway down image, warm ochre bedsheet and folds, a soft amber duvet folded down at the very bottom foreground. The central 60% must be a simple inviting empty space with a large pillow for a sleeping character to be composited later. Nobody in the bed. Bedside table on left with a glowing golden night light. At the top behind the headboard, through a wide window we see the distant futuristic city of office towers at night lit up by a far-away data center fire, orange sparks against deep dark blue and stars. Funny contrast: the safest comfiest bed vs the end of the world. Richly detailed amber lamplight and navy dramatic shadows, cel shading with painterly textures and hand drawn outlines, art directed animated feature. No cat, no robot, no people, no animals, no readable words, absolutely NO TITLE, no graphic overlays.
+
+## sign
+
+Use the reference for the exact two characters, expression and the gag of the heavy pot, but completely redraw as a portrait full bleed scene in a painterly animated feature. No text at all. A weary short round white cat employee with a black right ear patch, orange forehead stripes, yellow plaid shirt and blue lanyard is bent under an enormous matte black iron cooking wok strapped to its back. It has black bags under its eyes and a tear running down its face. The cat is in a modern glass-walled meeting room the morning after a disaster. Little blue and white robot on the right smiles smugly, holding out a report sheet to the cat. One cat paw holds a black pen whose tip is touching a mostly blank sheet on a clipboard, red official seal in one corner. The cat is about to sign the report. Upper third of image: moody blue dawn light washes into the office, silhouettes of bosses in suits seated in the background behind the conference table. Foreground: huge cat in center, enormous iron pot behind on left, small robot on right, paper clearly visible in lower middle. All important details within the central 80% of image. Depth, expressive hand-inked outlines, soft dramatic rim lighting, textured cel shaded animation, golden sunlight vs dark teal shadows, warm sympathetic treatment of cat. Top and bottom of frame are dim areas without characters. No text, no title, no watermark, no readable lettering, no border.

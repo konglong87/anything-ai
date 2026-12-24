@@ -51,6 +51,10 @@ Go beyond calling a model and learn how to build a runnable Agent:
 - Tool integration
 - Real projects
 
+## AI video workshop
+
+**[The Office Cat: an 18-second animated comic](./work-cat-ai-content-case.md)** — compare three cuts, step through nine poses and download the prompts.
+
 ## 🚀 Prerequisites
 
 Recommended: Complete Stage 0 and Stage 1 first

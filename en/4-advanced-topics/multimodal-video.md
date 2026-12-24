@@ -66,6 +66,8 @@ AI image generation (text-to-image) was impressive years ago, but "making it mov
 
 ## 📚 Further learning
 
+**[The Office Cat: an 18-second animated comic](./work-cat-ai-content-case.md)** — compare three cuts, step through nine poses and download the prompts.
+
 - Official: OpenAI Sora, Google Veo, Kuaishou Kling, ByteDance Seedance, Runway, Pika
 - Follow "video generation + world models" for more physically plausible dynamics
 

@@ -33,6 +33,8 @@ duration: 45min
 
 ### Video Scripts
 
+**[The Office Cat: an 18-second animated comic](../../4-advanced-topics/work-cat-ai-content-case.md)** — compare three cuts, step through nine poses and download the prompts.
+
 - Script structure
 - Storyboard design
 - Pacing control
