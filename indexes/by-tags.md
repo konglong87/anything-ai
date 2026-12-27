@@ -119,6 +119,7 @@
 ## AI Video
 
 - [Omnimodal AI & Video Generation: From Text-to-Image to Any-to-Any](en/4-advanced-topics/multimodal-video.md) - 30min (intermediate)
+- [AI Video Workflow: From a Five-Second Shot to a Finished Short](en/4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 - [The Office Cat: From AI Illustrations to an 18-Second Animated Comic](en/4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 
 ## AI anxiety
@@ -221,6 +222,7 @@
 ## AI视频
 
 - [全模态与 AI 视频生成：从「文生图」到「任意到任意」](4-advanced-topics/multimodal-video.md) - 30min (intermediate)
+- [AI 视频工作流：从 5 秒镜头到完整短片](4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 - [打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画](4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 
 ## AI认知
@@ -587,6 +589,7 @@
 
 ## Content Creation
 
+- [AI Video Workflow: From a Five-Second Shot to a Finished Short](en/4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 - [The Office Cat: From AI Illustrations to an 18-Second Animated Comic](en/4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 
 ## Context Engineering
@@ -1550,6 +1553,10 @@
 - [全模态与 AI 视频生成：从「文生图」到「任意到任意」](4-advanced-topics/multimodal-video.md) - 30min (intermediate)
 - [Omnimodal AI & Video Generation: From Text-to-Image to Any-to-Any](en/4-advanced-topics/multimodal-video.md) - 30min (intermediate)
 
+## Storyboard
+
+- [AI Video Workflow: From a Five-Second Shot to a Finished Short](en/4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
+
 ## System Prompt
 
 - [System Prompts Leaks - Decoding AI's Hidden Instructions](resources/external/system-prompts-leaks.md) - 30 min (intermediate)
@@ -1655,6 +1662,14 @@
 ## Vibe Coding
 
 - [AI Coding Agents 2026: Claude Code vs Cursor vs Codex vs Copilot](en/2-choose-tools/ai-coding-agents-2026.md) - 30min (intermediate)
+
+## Video Editing
+
+- [AI Video Workflow: From a Five-Second Shot to a Finished Short](en/4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
+
+## Video Generation
+
+- [AI Video Workflow: From a Five-Second Shot to a Finished Short](en/4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 
 ## Video Understanding
 
@@ -2917,11 +2932,16 @@
 
 ## 内容创作
 
+- [AI 视频工作流：从 5 秒镜头到完整短片](4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 - [打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画](4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 
 ## 出题
 
 - [教师AI应用指南](roles/teacher/README.md) - 30min (beginner)
+
+## 分镜
+
+- [AI 视频工作流：从 5 秒镜头到完整短片](4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 
 ## 制度文档
 
@@ -3550,9 +3570,17 @@
 - [编码规则 - Coding Rules](resources/specialized/coding-rules/README.md) - 20min (intermediate)
 - [通用编码规则](resources/specialized/coding-rules/common/README.md) - 15min (beginner)
 
+## 视频剪辑
+
+- [AI 视频工作流：从 5 秒镜头到完整短片](4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
+
 ## 视频理解
 
 - [GPT-6.3 Astra 实战案例：能看、能听、能一直干活的模型](4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
+
+## 视频生成
+
+- [AI 视频工作流：从 5 秒镜头到完整短片](4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 
 ## 角色分工
 

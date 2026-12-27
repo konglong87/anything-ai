@@ -113,7 +113,9 @@
 
 - [Advanced Topics](4-advanced-topics/README.md) - 1hour (advanced)
 - [进阶主题](4-advanced-topics/README.md) - 1hour (advanced)
+- [AI 视频工作流：从 5 秒镜头到完整短片](4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 - [Advanced Topics](en/4-advanced-topics/README.md) - 1hour (advanced)
+- [AI Video Workflow: From a Five-Second Shot to a Finished Short](en/4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 
 ## 20 min
 

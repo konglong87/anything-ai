@@ -67,6 +67,8 @@ version: 1.0
 
 ## 📚 延伸学习
 
+**[AI 视频工作流：从 5 秒镜头到完整短片](./video-generation-workflow.md)**：用自制素材练习单镜头生成、逐轮修改、三镜头剪辑和合成演示辨别。
+
 **[实战：打工猫的 18 秒动态漫画](./work-cat-ai-content-case.md)**：对比三版短片，拖动查看翻身九连帧，下载绘图提示词。
 
 - 各厂商官方：OpenAI Sora、Google Veo、快手可灵、字节 Seedance、Runway、Pika

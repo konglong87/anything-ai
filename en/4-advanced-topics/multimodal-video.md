@@ -66,6 +66,8 @@ AI image generation (text-to-image) was impressive years ago, but "making it mov
 
 ## 📚 Further learning
 
+**[AI Video Workflow: From a Five-Second Shot to a Finished Short](./video-generation-workflow.md)** — practice one-shot generation, focused revisions, three-shot editing, and identifying synthetic demonstrations with original assets.
+
 **[The Office Cat: an 18-second animated comic](./work-cat-ai-content-case.md)** — compare three cuts, step through nine poses and download the prompts.
 
 - Official: OpenAI Sora, Google Veo, Kuaishou Kling, ByteDance Seedance, Runway, Pika

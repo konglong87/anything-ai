@@ -2155,6 +2155,30 @@
     ]
   },
   {
+    "title": "AI 视频工作流：从 5 秒镜头到完整短片",
+    "path": "4-advanced-topics/video-generation-workflow.md",
+    "difficulty": "beginner",
+    "roles": [
+      "content-creator",
+      "designer",
+      "student"
+    ],
+    "type": "tutorial",
+    "duration": "1hour",
+    "tools": [
+      "Seedance",
+      "Runway",
+      "FFmpeg"
+    ],
+    "tags": [
+      "AI视频",
+      "视频生成",
+      "分镜",
+      "视频剪辑",
+      "内容创作"
+    ]
+  },
+  {
     "title": "打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画",
     "path": "4-advanced-topics/work-cat-ai-content-case.md",
     "difficulty": "intermediate",
@@ -5417,6 +5441,30 @@
     "tags": [
       "Reinforcement Learning",
       "RL"
+    ]
+  },
+  {
+    "title": "AI Video Workflow: From a Five-Second Shot to a Finished Short",
+    "path": "en/4-advanced-topics/video-generation-workflow.md",
+    "difficulty": "beginner",
+    "roles": [
+      "content-creator",
+      "designer",
+      "student"
+    ],
+    "type": "tutorial",
+    "duration": "1hour",
+    "tools": [
+      "Seedance",
+      "Runway",
+      "FFmpeg"
+    ],
+    "tags": [
+      "AI Video",
+      "Video Generation",
+      "Storyboard",
+      "Video Editing",
+      "Content Creation"
     ]
   },
   {

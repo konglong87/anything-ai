@@ -33,6 +33,8 @@ duration: 45min
 
 ### Video Scripts
 
+**[AI video workflow for beginners](../../4-advanced-topics/video-generation-workflow.md)** — generate, review, and edit three shots of an original product, identify synthetic demos, and rebuild a shot from a reference structure.
+
 **[The Office Cat: an 18-second animated comic](../../4-advanced-topics/work-cat-ai-content-case.md)** — compare three cuts, step through nine poses and download the prompts.
 
 - Script structure
