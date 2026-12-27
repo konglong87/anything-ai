@@ -17,6 +17,10 @@ tags: [许愿式编程, AI编程, Coding Agent, 性能优化, 代码重构]
 
 [Read in English](../../en/roles/vibe-coding/wish-driven-programming.md)
 
+![许愿式编程工作流总览](../../assets/images/wish-driven-programming-summary.png)
+
+*学习时可以只记住一条主线：先建立基线，再分析、出方案、分批执行，最后用证据验收。*
+
 ## 五个愿望
 
 1. 把这段代码的性能提升100倍
