@@ -24,6 +24,11 @@
 - [Harness Engineering - 驾驭AI工程](1-understand-ai/ai-engineering-paradigms/harness-engineering/README.md) - 25 min (advanced)
 - [Harness Engineering - 驾驭AI工程](en/1-understand-ai/ai-engineering-paradigms/harness-engineering/README.md) - 25 min (advanced)
 
+## Blender
+
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
+
 ## ChatGPT
 
 - [ChatGPT User Guide](2-choose-tools/tools/chatgpt/README.md) - 25 min (beginner)
@@ -90,6 +95,11 @@
 - [Claude技能和工具资源](resources/specialized/agent-skills-resources.md) - 10 min (beginner)
 - [产品经理 AI 应用指南](roles/product-manager/README.md) - 15 min (beginner)
 
+## Claude Code
+
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
+
 ## Copilot
 
 - [System Prompts Leaks - Decoding AI's Hidden Instructions](resources/external/system-prompts-leaks.md) - 30 min (intermediate)
@@ -135,8 +145,10 @@
 
 ## FFmpeg
 
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 - [AI 视频工作流：从 5 秒镜头到完整短片](4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 - [打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画](4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 - [AI Video Workflow: From a Five-Second Shot to a Finished Short](en/4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 - [The Office Cat: From AI Illustrations to an 18-Second Animated Comic](en/4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 
@@ -173,6 +185,16 @@
 - [打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画](4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 - [The Office Cat: From AI Illustrations to an 18-Second Animated Comic](en/4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 
+## Manim
+
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
+
+## Remotion
+
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
+
 ## Runway
 
 - [AI 视频工作流：从 5 秒镜头到完整短片](4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
@@ -182,6 +204,11 @@
 
 - [AI 视频工作流：从 5 秒镜头到完整短片](4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 - [AI Video Workflow: From a Five-Second Shot to a Finished Short](en/4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
+
+## Three.js
+
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 
 ## adk
 

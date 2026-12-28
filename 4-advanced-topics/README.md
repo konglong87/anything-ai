@@ -86,6 +86,8 @@ duration: 1hour
 
 **[AI 视频工作流：从 5 秒镜头到完整短片](./video-generation-workflow.md)**：从“剧本→资产→提示词→生成→后期”五步 SOP 开始，练习生成、验收、三镜头剪辑、辨别合成演示，以及按参考片结构做新镜头。
 
+**[不用视频模型也能出片：9 个代码生成视频的开源项目](./code-video-open-source.md)**：teardown、lemo-opuscar、video-shotcraft、explainer-video、huashu-art-motion、earshot、Manim、Blender MCP 等，用代码渲染出准确可复现的科普/产品/艺术短片。
+
 **[实战：打工猫的 18 秒动态漫画](./work-cat-ai-content-case.md)**：对比三版短片，拖动查看翻身九连帧，下载绘图提示词。
 
 ## 📖 学习资源

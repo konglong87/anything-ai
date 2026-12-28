@@ -55,6 +55,8 @@ Go beyond calling a model and learn how to build a runnable Agent:
 
 **[AI Video Workflow: From a Five-Second Shot to a Finished Short](./video-generation-workflow.md)** — start with a five-step SOP for script, assets, prompts, generation, and post-production, then practice generation, review, three-shot editing, and reference-structure reuse.
 
+**[Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](./code-video-open-source.md)** — teardown, lemo-opuscar, video-shotcraft, explainer-video, huashu-art-motion, earshot, Manim, and Blender MCP render accurate, reproducible explainers, promos, and art shorts in code.
+
 **[The Office Cat: an 18-second animated comic](./work-cat-ai-content-case.md)** — compare three cuts, step through nine poses and download the prompts.
 
 ## 🚀 Prerequisites

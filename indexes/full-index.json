@@ -1673,6 +1673,36 @@
     ]
   },
   {
+    "title": "不用视频模型也能出片：9 个代码生成视频的开源项目",
+    "path": "4-advanced-topics/code-video-open-source.md",
+    "difficulty": "beginner",
+    "roles": [
+      "content-creator",
+      "designer",
+      "developer"
+    ],
+    "type": "guide",
+    "duration": "30min",
+    "tools": [
+      "Claude Code",
+      "Remotion",
+      "Three.js",
+      "Manim",
+      "Blender",
+      "FFmpeg"
+    ],
+    "tags": [
+      "AI视频",
+      "代码生成视频",
+      "开源项目",
+      "Claude Skills",
+      "Remotion",
+      "Manim",
+      "Blender",
+      "内容创作"
+    ]
+  },
+  {
     "title": "Codex Harness 深度拆解：从 Agent 内核、工具编排到可扩展架构",
     "path": "4-advanced-topics/codex-harness-architecture.md",
     "difficulty": "advanced",
@@ -5222,6 +5252,36 @@
       "Agent",
       "LLM",
       "Automation"
+    ]
+  },
+  {
+    "title": "Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code",
+    "path": "en/4-advanced-topics/code-video-open-source.md",
+    "difficulty": "beginner",
+    "roles": [
+      "content-creator",
+      "designer",
+      "developer"
+    ],
+    "type": "guide",
+    "duration": "30min",
+    "tools": [
+      "Claude Code",
+      "Remotion",
+      "Three.js",
+      "Manim",
+      "Blender",
+      "FFmpeg"
+    ],
+    "tags": [
+      "AI Video",
+      "Code-Generated Video",
+      "Open Source",
+      "Claude Skills",
+      "Remotion",
+      "Manim",
+      "Blender",
+      "Content Creation"
     ]
   },
   {

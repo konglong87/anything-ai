@@ -118,6 +118,7 @@
 
 ## AI Video
 
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 - [Omnimodal AI & Video Generation: From Text-to-Image to Any-to-Any](en/4-advanced-topics/multimodal-video.md) - 30min (intermediate)
 - [AI Video Workflow: From a Five-Second Shot to a Finished Short](en/4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 - [The Office Cat: From AI Illustrations to an 18-Second Animated Comic](en/4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
@@ -221,6 +222,7 @@
 
 ## AI视频
 
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 - [全模态与 AI 视频生成：从「文生图」到「任意到任意」](4-advanced-topics/multimodal-video.md) - 30min (intermediate)
 - [AI 视频工作流：从 5 秒镜头到完整短片](4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 - [打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画](4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
@@ -454,7 +456,9 @@
 
 ## Blender
 
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 - [GPT-6.3 Astra 实战案例：能看、能听、能一直干活的模型](4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 - [GPT-6.3 Astra Showcase: A Model That Sees, Hears, and Keeps Working](en/4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 
 ## Boris Cherny
@@ -535,6 +539,11 @@
 - [Vibe Coding Tools Recommendation](roles/vibe-coding/tools.md) - 20min (beginner)
 - [氛围编程工具推荐](roles/vibe-coding/tools.md) - 20min (beginner)
 
+## Claude Skills
+
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
+
 ## CoT
 
 - [Agent 工作原理：感知→规划→行动→反思](3-ai-agents/agent-workflow.md) - 20min (intermediate)
@@ -545,6 +554,10 @@
 - [Coding Agent in Practice: From Beginner to Productive Collaboration](en/3-ai-agents/coding-agent-practice.md) - 30min (intermediate)
 - [Programmer Practical Prompts](en/prompts/by-role/programmer-prompts.md) - 25 min (intermediate)
 - [程序员实战提示词](prompts/by-role/programmer-prompts.md) - 25 min (intermediate)
+
+## Code-Generated Video
+
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 
 ## Codex
 
@@ -589,6 +602,7 @@
 
 ## Content Creation
 
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 - [AI Video Workflow: From a Five-Second Shot to a Finished Short](en/4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 - [The Office Cat: From AI Illustrations to an 18-Second Animated Comic](en/4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 
@@ -1172,6 +1186,11 @@
 - [机器学习基础](4-advanced-topics/ml-basics.md) - 30 min (intermediate)
 - [Machine Learning Basics](en/4-advanced-topics/ml-basics.md) - 30 min (intermediate)
 
+## Manim
+
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
+
 ## Memory
 
 - [Memory Mechanisms](1-understand-ai/how-ai-thinks/memory-mechanisms.md) - 20 min (intermediate)
@@ -1253,6 +1272,7 @@
 - [China's LLM Landscape 2026: DeepSeek vs GLM vs Kimi vs Qwen](en/2-choose-tools/china-llm-landscape-2026.md) - 30min (intermediate)
 - [Hermes Agent Guide](en/2-choose-tools/tools/hermes/README.md) - 45min (intermediate)
 - [Hermes Agent Complete Guide](en/3-ai-agents/hermes-agent/README.md) - 60min (intermediate)
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 
 ## Open Source Model
 
@@ -1456,6 +1476,11 @@
 - [Reinforcement Learning](4-advanced-topics/rl.md) - 60 min (advanced)
 - [强化学习](4-advanced-topics/rl.md) - 60 min (advanced)
 - [Reinforcement Learning](en/4-advanced-topics/rl.md) - 60 min (advanced)
+
+## Remotion
+
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 
 ## Research
 
@@ -2874,6 +2899,10 @@
 
 - [AI编程助手实战案例](roles/programmer/code-assistant.md) - 30min (intermediate)
 
+## 代码生成视频
+
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
+
 ## 代码重构
 
 - [许愿式编程：把一句愿望变成完整工程闭环](roles/vibe-coding/wish-driven-programming.md) - 15min (intermediate)
@@ -2932,6 +2961,7 @@
 
 ## 内容创作
 
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 - [AI 视频工作流：从 5 秒镜头到完整短片](4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 - [打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画](4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 
@@ -3134,6 +3164,10 @@
 ## 开源模型
 
 - [DeepSeek使用指南](2-choose-tools/tools/deepseek/README.md) - 45min (beginner)
+
+## 开源项目
+
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 
 ## 强化学习
 

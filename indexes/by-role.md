@@ -149,9 +149,11 @@
 
 ## content-creator
 
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 - [交互式世界模拟：能力边界与评估清单](4-advanced-topics/interactive-world-models.md) - 15min (intermediate)
 - [AI 视频工作流：从 5 秒镜头到完整短片](4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 - [打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画](4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 - [AI Video Workflow: From a Five-Second Shot to a Finished Short](en/4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 - [The Office Cat: From AI Illustrations to an 18-Second Animated Comic](en/4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
 - [Writing Scenario Prompts](en/prompts/by-scene/writing-prompts.md) - 20 min (beginner)
@@ -164,11 +166,13 @@
 
 ## designer
 
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 - [GPT-6.3 Astra 实战案例：能看、能听、能一直干活的模型](4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 - [交互式世界模拟：能力边界与评估清单](4-advanced-topics/interactive-world-models.md) - 15min (intermediate)
 - [全模态与 AI 视频生成：从「文生图」到「任意到任意」](4-advanced-topics/multimodal-video.md) - 30min (intermediate)
 - [AI 视频工作流：从 5 秒镜头到完整短片](4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
 - [打工猫的「大睡理论」：从 AI 插画到 18 秒动态漫画](4-advanced-topics/work-cat-ai-content-case.md) - 30min (intermediate)
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 - [GPT-6.3 Astra Showcase: A Model That Sees, Hears, and Keeps Working](en/4-advanced-topics/gpt-6.3-astra-showcase.md) - 25min (intermediate)
 - [Omnimodal AI & Video Generation: From Text-to-Image to Any-to-Any](en/4-advanced-topics/multimodal-video.md) - 30min (intermediate)
 - [AI Video Workflow: From a Five-Second Shot to a Finished Short](en/4-advanced-topics/video-generation-workflow.md) - 1hour (beginner)
@@ -194,6 +198,7 @@
 - [Coding Agent 实战指南：从入门到高效协作](3-ai-agents/coding-agent-practice.md) - 30min (intermediate)
 - [Hermes Agent 完整指南](3-ai-agents/hermes-agent/README.md) - 60min (intermediate)
 - [多 Agent 协作实战：从单兵作战到团队协同](3-ai-agents/multi-agent-collaboration.md) - 30min (advanced)
+- [不用视频模型也能出片：9 个代码生成视频的开源项目](4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 - [编码标准 - 通用编码规范](5-skills/coding-standards/README.md) - 45min (beginner)
 - [技能包设计模式课程索引](5-skills/course/INDEX.md) - 8h (advanced)
 - [技能包设计模式课程索引](5-skills/course/README.md) - 8h (advanced)
@@ -215,6 +220,7 @@
 - [Coding Agent in Practice: From Beginner to Productive Collaboration](en/3-ai-agents/coding-agent-practice.md) - 30min (intermediate)
 - [Hermes Agent Complete Guide](en/3-ai-agents/hermes-agent/README.md) - 60min (intermediate)
 - [Multi-Agent Collaboration in Practice: From Solo to Team](en/3-ai-agents/multi-agent-collaboration.md) - 30min (advanced)
+- [Video Without a Video Model: 9 Open-Source Projects That Generate Film in Code](en/4-advanced-topics/code-video-open-source.md) - 30min (beginner)
 - [Skill Design Patterns Course Index](en/5-skills/course/INDEX.md) - 8h (advanced)
 - [Skills Package Design Patterns Course Index](en/5-skills/course/README.md) - 8h (advanced)
 - [Chapter 2: Entry Pattern - Unified Dispatch Center](en/5-skills/course/chapter-02-entry-pattern.md) - 60min (intermediate)
