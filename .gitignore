@@ -12,6 +12,10 @@ public/llms-full.txt
 .vitepress/config.mts.timestamp-*.mjs
 .playwright-mcp/
 
+# 本地草稿/产物：非文档站内容，不入库也不参与 frontmatter/索引扫描
+pipeline/
+generated-images/
+
 # OS files
 .DS_Store
 Thumbs.db

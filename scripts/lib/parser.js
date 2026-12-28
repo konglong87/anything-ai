@@ -6,6 +6,27 @@
 const fs = require('fs');
 const path = require('path');
 const matter = require('gray-matter');
+const { execFileSync } = require('child_process');
+
+// 目录是否被 .gitignore 忽略。本地草稿/产物目录（如 pipeline/、generated-images/）
+// 不是文档站内容，应与 CI 的干净检出保持一致：跳过，不参与 frontmatter/索引扫描。
+// 结果缓存，避免对同一目录重复 fork git。
+const _ignoreCache = new Map();
+function isGitIgnored(dir) {
+  const rel = path.relative(process.cwd(), dir);
+  if (!rel || rel.startsWith('..')) return false;
+  if (_ignoreCache.has(rel)) return _ignoreCache.get(rel);
+  let ignored = false;
+  try {
+    // check-ignore 对忽略路径退出码 0，未忽略为 1；非 git 环境抛错按未忽略处理
+    execFileSync('git', ['check-ignore', '-q', rel], { stdio: 'ignore' });
+    ignored = true;
+  } catch (e) {
+    ignored = false;
+  }
+  _ignoreCache.set(rel, ignored);
+  return ignored;
+}
 
 /**
  * 解析单个Markdown文件
@@ -45,8 +66,8 @@ function scanMarkdownFiles(dir, fileList = []) {
     }
 
     if (stat.isDirectory()) {
-      // 跳过隐藏目录和node_modules
-      if (!file.startsWith('.') && file !== 'node_modules') {
+      // 跳过隐藏目录、node_modules，以及被 .gitignore 忽略的目录
+      if (!file.startsWith('.') && file !== 'node_modules' && !isGitIgnored(filePath)) {
         scanMarkdownFiles(filePath, fileList);
       }
     } else if (file.endsWith('.md')) {
