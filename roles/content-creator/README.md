@@ -47,7 +47,7 @@ duration: 45min
 
 ### 视频脚本
 
-**[AI 视频工作流入门](../../4-advanced-topics/video-generation-workflow.md)**：用一个自制产品练习生成、验收、剪辑三个镜头，学会辨别合成演示和用参考片结构做新镜头。
+**[AI 视频工作流入门](../../4-advanced-topics/video-generation-workflow.md)**：按“剧本→资产→提示词→生成→后期”五步生产线，练习生成、验收、剪辑三个镜头，学会辨别合成演示和用参考片结构做新镜头。
 
 **[实战：打工猫的 18 秒动态漫画](../../4-advanced-topics/work-cat-ai-content-case.md)**：对比三版短片，拖动查看翻身九连帧，下载绘图提示词。
 

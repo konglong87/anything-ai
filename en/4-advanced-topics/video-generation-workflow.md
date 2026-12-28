@@ -9,8 +9,8 @@ prerequisites: ["en/4-advanced-topics/multimodal-video"]
 tags: [AI Video, Video Generation, Storyboard, Video Editing, Content Creation]
 author: "konglong"
 created: 2026-12-27
-updated: 2026-12-27
-version: 1.1
+updated: 2026-12-28
+version: 1.2
 ---
 
 # AI Video Workflow: From a Five-Second Shot to a Finished Short
@@ -18,6 +18,105 @@ version: 1.1
 > Complete four exercises: generate a five-second product shot, expand the same idea into a three-shot short, decide whether an "AI operating a computer" video is a recording or a synthetic demonstration, then build a new shot from the structure of a reference video.
 
 **The basic division of labor: a language model clarifies the idea, a video model generates imagery, and an editor assembles the finished piece.** These capabilities may live in one product or several. Check the actual interface and documentation of the tools you use.
+
+## A five-step SOP you can follow
+
+Remember the production line as five words: **script → assets → prompts → generation → post-production**. The exercises below test each step separately, which makes the process easier to follow on a first project.
+
+### 1. Write the script
+
+Start with one sentence for the main line, three satisfying beats, and an ending hook. Ask the model for shot-level output instead of a story summary. Each shot should name the scene, people, action, dialogue, purpose, and duration.
+
+```text
+Turn this idea into a short video script for AI video generation.
+
+Topic:
+Target audience:
+Video duration:
+One-sentence main line:
+
+Return:
+1. One-sentence main line
+2. Three satisfying beats
+3. Ending hook
+4. Storyboard table
+5. Scene, people, action, dialogue, and duration for every shot
+
+Give each shot one main action. Avoid too many people, complex camera moves,
+or several events happening at the same time.
+```
+
+### 2. Build image assets
+
+Create reusable character, scene, and prop assets before generating shots. Keep the image name, character-card name, and prompt reference identical to reduce character drift.
+
+Use a consistent naming pattern:
+
+```text
+character_Lin-Xiao_front
+character_Lin-Xiao_full-body
+scene_office_camera-A
+scene_office_camera-B
+prop_phone_front
+```
+
+For a two-person scene, make a reference board first. Confirm positions, eye lines, lighting, spatial relationships, and camera placement. Store characters, scenes, props, prompts, and generated versions in separate folders.
+
+### 3. Write segmented prompts
+
+Keep each segment around 10 seconds and give each prompt one shot-level job. Use a fixed pattern of **style words + character name + scene name + action + camera words**, with exact image references.
+
+```text
+Generate a video shot of about 10 seconds.
+
+Visual style:
+Character reference image:
+Scene reference image:
+Main action:
+Facial expression:
+Shot size:
+Camera movement:
+Lighting and color:
+Pacing:
+
+Keep the character's appearance, clothing, hairstyle, and scene layout stable.
+Perform only one main action.
+No captions, watermark, extra text, or brand marks.
+```
+
+### 4. Generate the video
+
+Package images by character, scene, and prop before generating. The character-card name must match the image filename, and the prompt must use that same reference name. Generate a low-resolution preview first, then increase resolution after the shot passes review.
+
+Review one shot at a time. Use version names such as:
+
+```text
+shot-01-v1.mp4
+shot-01-v2.mp4
+shot-01-v3-approved.mp4
+```
+
+Change one variable per round and write “keep everything else from the previous version unchanged.” This gives you a rollback point and makes each result easier to explain.
+
+### 5. Post-production
+
+Use an editor to remove pauses, arrange shots, add captions, music, and sound effects. Create important text in the editor instead of relying on video generation to render it accurately.
+
+Before export, check lip sync, visual glitches, caption typos, audio levels, and shot transitions. Finish a silent rough cut before adding sound and packaging so problems stay easy to locate.
+
+## Three pitfalls to avoid
+
+### Music and asset permissions
+
+Treat popular music as a style reference until platform and commercial permissions are confirmed. 《囚笼》 can be an atmosphere reference, but should not be assumed to be commercially cleared. Record the source and usage terms for music, fonts, reference clips, and images.
+
+### Likeness and copyright
+
+Review AI-generated celebrity likenesses, photos of real people, famous lines, film clips, logos, and distinctive packaging separately. Before commercial publication, check the applicable local law and platform rules for likeness, copyright, and trademark use.
+
+### Consistency rules
+
+Every prompt should keep the style words, character name, scene name, and camera words. Keep character cards, filenames, and prompt references exactly aligned to reduce drift across shots.
 
 ## 1. Prepare your materials
 

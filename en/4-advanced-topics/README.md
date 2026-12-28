@@ -53,7 +53,7 @@ Go beyond calling a model and learn how to build a runnable Agent:
 
 ## AI video workshop
 
-**[AI Video Workflow: From a Five-Second Shot to a Finished Short](./video-generation-workflow.md)** — use original assets to practice generation, review, three-shot editing, identifying synthetic demonstrations, and rebuilding a shot from a reference structure.
+**[AI Video Workflow: From a Five-Second Shot to a Finished Short](./video-generation-workflow.md)** — start with a five-step SOP for script, assets, prompts, generation, and post-production, then practice generation, review, three-shot editing, and reference-structure reuse.
 
 **[The Office Cat: an 18-second animated comic](./work-cat-ai-content-case.md)** — compare three cuts, step through nine poses and download the prompts.
 
