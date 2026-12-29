@@ -250,7 +250,10 @@ export default defineConfig({
     'CLAUDE.md',
     // 内部计划稿与临时素材，不应作为页面发布（否则会进 sitemap 并带上 canonical/JSON-LD）
     'GEO-PLAN.md',
-    '_temp_karpathy/**'
+    '_temp_karpathy/**',
+    // 本地草稿/产物，与 .gitignore 保持一致
+    '**/pipeline/**',
+    '**/generated-images/**'
   ],
 
   // 路由重写规则（修复根路径和英文路径404）

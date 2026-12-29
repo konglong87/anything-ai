@@ -19,7 +19,7 @@ version: 1.0
 
 **The division of labor: video models are good at realism and surprise; code rendering is good at accuracy and reproducibility.** For explainers, product demos, data animation, and formula derivations, the code route is usually steadier, cheaper, and easier to revise than a video model.
 
-Details below were checked against each project's GitHub repo and README on 2026-12-28; star counts are from that date. Features and licenses follow each repo's latest notes.
+Details below were checked against each project's GitHub repo and README on 2026-12-28. Features and licenses follow each repo's latest notes.
 
 ## Quick picker
 
@@ -89,7 +89,7 @@ Drops 2D characters into a colorful 3D town with ink outlines, painted textures,
 - Agents check your frames against the reports; final output is a 2K render and sound mix.
 - Watch disk space: every Remotion bundle copies `public/` (~1.3 GB) into a temp folder, so point `REMOTION_TMP` at a large drive.
 
-Reference frames are for studying the look only — story, characters, and voice should be your own. Viral-viewer claims belong to the author's video page, not to something the repo verifies.
+Reference frames are for studying the look only — story, characters, and voice should be your own.
 
 ## 5. explainer-video: 133 templates
 

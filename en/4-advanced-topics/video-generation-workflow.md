@@ -108,7 +108,7 @@ Before export, check lip sync, visual glitches, caption typos, audio levels, and
 
 ### Music and asset permissions
 
-Treat popular music as a style reference until platform and commercial permissions are confirmed. 《囚笼》 can be an atmosphere reference, but should not be assumed to be commercially cleared. Record the source and usage terms for music, fonts, reference clips, and images.
+Treat popular music as a style reference until platform and commercial permissions are confirmed. Record the source and usage terms for music, fonts, reference clips, and images.
 
 ### Likeness and copyright
 
